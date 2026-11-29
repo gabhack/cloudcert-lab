@@ -190,7 +190,7 @@
     </section>
 
     <section class="cro-paywall">
-      <span class="badge badge-brand">ALL 9 CERTIFICATIONS · 2,860 PRO SCENARIOS · $19.99 ONE-TIME</span>
+      <span class="badge badge-brand">ALL 11 CERTIFICATIONS · 2,860 PRO SCENARIOS · $19.99 ONE-TIME</span>
       <h3>Turn Your Study Plan Into a First-Try Pass (Zero Subscriptions)</h3>
       <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
         Unlock all <strong>44 full-length timed mock exams (2,860 scenarios)</strong> across AWS, Microsoft Azure AI-901, and Google Cloud GenAI Leader, plus the downloadable offline HTML bundle and <strong>Master Exam Hacks Cheat Sheets PDF</strong> for <strong>$19.99 USD once</strong> (96% off $549+ individual Udemy pricing).
@@ -248,14 +248,14 @@
           </ul>
         </div>
       </div>
-      <div>Updated 2026-11-28 · CloudCert Lab Independent Practice Exam Simulator.</div>
+      <div>Updated 2026-11-29 · CloudCert Lab Independent Practice Exam Simulator.</div>
     </footer>
   </main>
 
   <aside class="sticky-cro-bar" aria-label="Quick exam actions">
     <div class="sticky-cro-inner">
       <div style="font-size:var(--fs-sm);">
-        <strong>2026–2027 Study Plan Ready:</strong> Launch 165 Free Qs or unlock all <strong>2,860 Qs + 225-Hack PDF ($19.99 once)</strong>
+        <strong>2026–2027 Study Plan Ready:</strong> Launch 165 Free Qs or unlock all <strong>2,860 Qs + 275-Hack PDF ($19.99 once)</strong>
       </div>
       <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
         <a class="btn" href="../../">Start Free Simulator</a>
@@ -477,7 +477,7 @@
             planRows.push({
               week: w,
               phase: isFinal ? "Final Exam Readiness Gate" : `Timed Full-Mock Sprint #${mockNum}`,
-              focus: isFinal ? `Full Timed 65-Q Simulation + 225-Hack Cheat Sheet Review (Target ${c.pass + 10}%+)` : `Full-Length Timed 65-Q Mock Exam + Weakest-Domain Remediation`,
+              focus: isFinal ? `Full Timed 65-Q Simulation + 275-Hack Cheat Sheet Review (Target ${c.pass + 10}%+)` : `Full-Length Timed 65-Q Mock Exam + Weakest-Domain Remediation`,
               tasks: [
                 `Sit 1–2 full-length timed 65-question mock exams under strict pacing (${Math.max(2, Math.round(hrsPerWk * 0.45))}h)`,
                 `Review every missed distractor & re-test missed questions until scoring ${c.pass + 10}%+ (${Math.max(1, Math.round(hrsPerWk * 0.4))}h)`,
@@ -491,7 +491,7 @@
           `# ${c.name} — ${weeks}-Week Study Plan (${totalHrs} Total Hours)`,
           `- Official Exam Fee: $${c.fee} USD | Pass Bar: ${c.pass}% | Target Mock Score: ${c.pass + 10}%+`,
           `- Free 15-Q Simulator: https://gabhack.github.io/cloudcert-lab/?exam=${c.simSlug}&mode=study`,
-          `- Pro All-Access Vault (2,860 Qs + 225-Hack PDF): ${PRO_URL}`,
+          `- Pro All-Access Vault (2,860 Qs + 275-Hack PDF): ${PRO_URL}`,
           ""
         ];
         planRows.forEach((r) => {
