@@ -49,7 +49,7 @@ const KDP_COMPANIONS = {
   "azure-ai-901": {
     title: "Microsoft Azure AI Fundamentals (AI-901) Practice Tests",
     url: "https://www.amazon.com/dp/B0HS93MZC7",
-    badge: "FREE on Kindle Unlimited ($2.99 eBook · Paperback $11.99)",
+    badge: "FREE on Kindle Unlimited ($2.99 eBook · Paperback $16.99)",
   },
   "azure-ai-103": {
     title: "Microsoft Azure AI-103 (AI & Agents) Practice Tests (2026–2027 Edition)",
@@ -64,7 +64,7 @@ const KDP_COMPANIONS = {
   "gcp-genai-leader": {
     title: "Google Cloud Certified Generative AI Leader Practice Tests",
     url: "https://www.amazon.com/dp/B0HSL1MYYM",
-    badge: "FREE on Kindle Unlimited ($2.99 eBook · Paperback $11.99)",
+    badge: "FREE on Kindle Unlimited ($2.99 eBook · Paperback $16.99)",
   },
   default: {
     title: "2026–2027 Multi-Cloud & AWS Practice Exams Series by Gabriel N.",
@@ -384,7 +384,7 @@ function openCertDetail(slug) {
       </div>
       <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
         <a class="btn" href="${escapeHtml(getKdpCompanion(cert.slug).url)}" target="_blank" rel="noopener">Amazon Book →</a>
-        ${getUdemyCompanion(cert.slug) ? `<a class="btn btn-ghost" href="${escapeHtml(getUdemyCompanion(cert.slug))}" target="_blank" rel="noopener">Udemy Course ($49.99) →</a>` : ""}
+        ${getUdemyCompanion(cert.slug) ? `<a class="btn btn-ghost" href="${escapeHtml(getUdemyCompanion(cert.slug))}" target="_blank" rel="noopener">Udemy ($12.99 Launch Deal) →</a>` : ""}
       </div>
     </div>
   `;
@@ -401,7 +401,7 @@ function openCertDetail(slug) {
       box.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
           <span class="badge badge-info">FREE CHEAT SHEET SAMPLE (3 OF 25 ${escapeHtml(cert.code)} EXAM HACKS)</span>
-          <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/" style="font-size:var(--fs-sm); font-weight:600; color:var(--brand);">See All 27 Free Hacks →</a>
+          <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/" style="font-size:var(--fs-sm); font-weight:600; color:var(--brand);">See All 33 Free Hacks →</a>
         </div>
         ${hacks
           .map(
@@ -719,7 +719,7 @@ function finishExam() {
            </a>
            <button class="btn" type="button" id="btnResultUnlock">Already Have a Key? Activate</button>
            <a class="btn btn-ghost" href="exams/cloud-ai-exam-costs-passing-scores-2026/">Compare Exam Costs &amp; Pass Bars</a>
-           ${udemyUrl ? `<a class="btn btn-ghost" href="${escapeHtml(udemyUrl)}" target="_blank" rel="noopener">Or Buy ${escapeHtml(STATE.activeCert.code)} on Udemy ($49.99) →</a>` : ""}
+           ${udemyUrl ? `<a class="btn btn-ghost" href="${escapeHtml(udemyUrl)}" target="_blank" rel="noopener">Or Buy ${escapeHtml(STATE.activeCert.code)} on Udemy ($12.99 Deal) →</a>` : ""}
          </div>
          <div class="cro-trust-row">
            <span>✓ Zero Monthly Subscription</span>
@@ -1027,7 +1027,7 @@ function renderFlashcard() {
         <button class="btn" type="button" id="btnFlashTimed">Take Timed 15-Q Test</button>
         ${!STATE.isPro ? `<a class="btn btn-primary" href="${CONFIG.CHECKOUT_URL}">Unlock All 2,860 Qs ($19.99) →</a>` : ""}
         <a class="btn btn-ghost" href="${escapeHtml(kdp.url)}" target="_blank" rel="noopener">Amazon Book →</a>
-        ${udemyUrl ? `<a class="btn btn-ghost" href="${escapeHtml(udemyUrl)}" target="_blank" rel="noopener">Udemy Course ($49.99) →</a>` : ""}
+        ${udemyUrl ? `<a class="btn btn-ghost" href="${escapeHtml(udemyUrl)}" target="_blank" rel="noopener">Udemy ($12.99 Launch Deal) →</a>` : ""}
       </div>
     `;
     $("btnFlashRestart").onclick = () => startFlashcards(cert.slug);

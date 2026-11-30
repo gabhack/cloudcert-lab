@@ -216,9 +216,9 @@
         </div><div class="hack-callout" style="margin-top:0.6rem;">
           <strong>Hack #3 (Domain 1: Design Secure Architectures):</strong> Block/Deny a specific IP address = Network ACL (stateless, supports Deny). Instance-level Allow firewall = Security Group (stateful, Allow only). Free private path to S3 or DynamoDB = Gateway VPC Endpoint. Private path to any other AWS service = Interface VPC Endpoint (PrivateLink).
         </div><div class="hack-callout" style="margin-top:0.6rem;">
-          <strong>Hack #4 (Domain 1: Design Secure Architectures):</strong> Read the final question sentence first to lock onto the deciding constraint (e.g., LEAST operational overhead vs MOST cost-effective), then eliminate any option that requires manual scripting or unmanaged infrastructure.
+          <strong>Hack #4 (Domain 2: Design Resilient Architectures):</strong> High Availability / Failover (synchronous) = RDS Multi-AZ. Offload heavy read traffic (asynchronous) = Read Replicas. Microsecond DynamoDB cache = DAX. Leaderboards / session state / sub-ms SQL cache = ElastiCache for Redis.
         </div><div class="hack-callout" style="margin-top:0.6rem;">
-          <strong>Hack #5 (Domain 1: Design Secure Architectures):</strong> Never pick static IAM User access keys! Always choose IAM Roles + STS AssumeRole for cross-account or compute permissions, AWS Secrets Manager for automated DB password rotation, AWS WAF for Layer 7 SQLi/XSS/IP rate limiting, and Amazon Macie for finding PII in S3.
+          <strong>Hack #5 (Domain 1: Design Secure Architectures):</strong> Layer 7 HTTP/HTTPS/Path/Host/Redirects = ALB. Layer 4 TCP/UDP + Static IP / Elastic IP + Extreme low latency = NLB. Third-party Firewall/IDS inline inspection = GWLB.
         </div>
     </section>
 
@@ -242,7 +242,7 @@
 
     <section class="kdp-cross-sell">
       <div>
-        <span class="badge badge-info">Kindle Unlimited $0.00 · eBook $2.99 · Paperback $11.99</span>
+        <span class="badge badge-info">Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99</span>
         <div style="font-weight:700; margin-top:0.3rem;">Companion Book on Amazon: AWS Certified Solutions Architect Associate (SAA-C03) Practice Tests</div>
         <div style="font-size:var(--fs-sm); color:var(--muted);">Study offline on Kindle, tablet, or paperback alongside the interactive CloudCert Lab simulator.</div>
       </div>
@@ -283,7 +283,7 @@
           </ul>
         </div>
       </div>
-      <div>Updated 2026-11-29 · CloudCert Lab Independent Practice Exam Simulator.</div>
+      <div>Updated 2026-11-30 · CloudCert Lab Independent Practice Exam Simulator.</div>
     </footer>
   </main>
   <aside class="sticky-cro-bar" aria-label="Quick exam actions">

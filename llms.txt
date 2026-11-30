@@ -48,9 +48,9 @@
 - [AWS DVA-C03 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03DEC26)
 
 ## Companion Amazon Kindle & Paperback Editions (Free on Kindle Unlimited)
-- [Microsoft Azure AI Fundamentals (AI-901) Practice Tests](https://www.amazon.com/dp/B0HS93MZC7): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $11.99
-- [Google Cloud Certified Generative AI Leader Practice Tests](https://www.amazon.com/dp/B0HSL1MYYM): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $11.99
-- [AWS Certified AI Practitioner (AIF-C01) Practice Tests](https://www.amazon.com/dp/B0HQXNM3VY): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $9.99
-- [AWS Certified Machine Learning Engineer Associate (MLA-C01) Practice Tests](https://www.amazon.com/dp/B0HS1GKQSQ): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $11.99
-- [AWS Certified Solutions Architect Associate (SAA-C03) Practice Tests](https://www.amazon.com/dp/B0HRVB8PZ3): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $11.99
-- [AWS Certified Cloud Practitioner (CLF-C02) Practice Exams — 410 Questions](https://www.amazon.com/dp/B0HQ8ZT44Y): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $12.49
+- [Microsoft Azure AI Fundamentals (AI-901) Practice Tests](https://www.amazon.com/dp/B0HS93MZC7): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
+- [Google Cloud Certified Generative AI Leader Practice Tests](https://www.amazon.com/dp/B0HSL1MYYM): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
+- [AWS Certified AI Practitioner (AIF-C01) Practice Tests](https://www.amazon.com/dp/B0HQXNM3VY): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
+- [AWS Certified Machine Learning Engineer Associate (MLA-C01) Practice Tests](https://www.amazon.com/dp/B0HS1GKQSQ): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
+- [AWS Certified Solutions Architect Associate (SAA-C03) Practice Tests](https://www.amazon.com/dp/B0HRVB8PZ3): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
+- [AWS Certified Cloud Practitioner (CLF-C02) Practice Exams — 410 Questions](https://www.amazon.com/dp/B0HQ8ZT44Y): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
