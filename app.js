@@ -1303,8 +1303,12 @@ function initReadinessCalculator(preselectSlug) {
 function renderPromoBanner() {
   const el = $("promoBanner");
   if (!el) return;
+  const now = Date.now();
   const dvaLaunchMs = Date.parse("2026-12-01T00:00:00Z");
-  const daysToDva = Math.ceil((dvaLaunchMs - Date.now()) / 86400000);
+  const dec1EndMs = Date.parse("2026-12-02T08:00:00Z");
+  const dec3EndMs = Date.parse("2026-12-04T08:00:00Z");
+  const daysToDva = Math.ceil((dvaLaunchMs - now) / 86400000);
+
   if (daysToDva > 0 && daysToDva <= 14) {
     el.innerHTML = `
       <div>
@@ -1314,14 +1318,32 @@ function renderPromoBanner() {
       </div>
       <a class="btn btn-primary" href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs) →</a>
     `;
+  } else if (now < dec1EndMs) {
+    el.innerHTML = `
+      <div>
+        <span class="badge badge-brand">LIVE TODAY (DEC 1, 2026) · AWS DVA-C03 LAUNCH + MLA-C01 KINDLE $0</span>
+        <div style="font-weight:700; margin-top:0.25rem;">AWS DVA-C03 Is Officially LIVE Today (Replacing DVA-C02) · MLA-C01 Kindle Book FREE Until Tonight ($0)</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="exams/aws-dva-c02-vs-dva-c03/">DVA-C02 vs DVA-C03 Migration</a> · <a href="https://www.amazon.com/dp/B0HS1GKQSQ" target="_blank" rel="noopener">Free MLA-C01 Kindle ($0 Today)</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
+      </div>
+      <a class="btn btn-primary" href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs) →</a>
+    `;
+  } else if (now < dec3EndMs) {
+    el.innerHTML = `
+      <div>
+        <span class="badge badge-brand">48H FREE KINDLE PROMO (DEC 2–3) · $0.00 + NEW DVA-C03 LIVE</span>
+        <div style="font-weight:700; margin-top:0.25rem;">Google Cloud Generative AI Leader Practice Tests Kindle eBook is FREE ($0) Dec 2–3 + New AWS DVA-C03 Live</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="exams/gcp-genai-leader/">GCP GenAI Leader Guide</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
+      </div>
+      <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HSL1MYYM" target="_blank" rel="noopener">Get Free Kindle Book ($0) →</a>
+    `;
   } else {
     el.innerHTML = `
       <div>
-        <span class="badge badge-info">2026–2027 ROADMAP · FREE CHEAT SHEET &amp; COMPANION BOOKS</span>
-        <div style="font-weight:700; margin-top:0.25rem;">Not sure which exam to take first? Grab our Free 33-Hack Cheat Sheet or read FREE on Kindle Unlimited</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">Guides: <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a> · <a href="exams/aws-associate-certifications-comparison-2026/">AWS Associate Comparison</a> · <a href="exams/ai-certifications-comparison-2026/">2026 AI Certs</a></div>
+        <span class="badge badge-brand">2026–2027 LIVE BLUEPRINTS · DVA-C03 · AZURE AI-103 · AWS AIP-C01 PRO</span>
+        <div style="font-weight:700; margin-top:0.25rem;">Practice 165 Free Questions Across 11 Updated Certifications + Free 33-Hack Exam Cheat Sheet</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Guides: <a href="exams/aws-dva-c03/">New DVA-C03</a> · <a href="exams/azure-ai-103/">Azure AI-103</a> · <a href="exams/aws-aip-c01/">AWS AIP-C01 Pro</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
       </div>
-      <a class="btn btn-primary" href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet →</a>
+      <a class="btn btn-primary" href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs) →</a>
     `;
   }
 }
