@@ -11,7 +11,7 @@
 
 ## Free Exam Blueprint Guides & Sample Questions
 - [Microsoft Azure AI-901 Practice Exam (15 Free / 260 Pro)](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-901/): 4 Full-Length 65-Question Mock Tests (260 Scenarios) · Microsoft Foundry, AI Agents, RAG & Responsible AI
-- [Google Cloud GenAI Leader Practice Exam (15 Free / 260 Pro)](https://gabhack.github.io/cloudcert-lab/exams/gcp-genai-leader/): 4 Full-Length Mock Tests (260 Scenarios) · Gemini, Vertex AI, Grounding, Agentspace & AI Governance
+- [Google Cloud GenAI Leader Practice Exam (15 Free / 260 Pro)](https://gabhack.github.io/cloudcert-lab/exams/gcp-genai-leader/): 4 Full-Length Mock Tests (260 Scenarios) · Gemini Enterprise, Vertex AI Agent Platform, Agent Search, Grounding & SAIF
 - [AWS AIF-C01 Practice Exam (15 Free / 260 Pro)](https://gabhack.github.io/cloudcert-lab/exams/aws-aif-c01/): 4 Full-Length 65-Question Mock Tests (260 Scenarios) · Bedrock, SageMaker, RAG & Responsible AI
 - [AWS MLA-C01 Practice Exam (15 Free / 260 Pro)](https://gabhack.github.io/cloudcert-lab/exams/aws-mla-c01/): 4 Full-Length 65-Question Practice Exams (260 Scenarios) · SageMaker Pipelines, Feature Store & MLOps
 - [AWS DEA-C01 Practice Exam (15 Free / 260 Pro)](https://gabhack.github.io/cloudcert-lab/exams/aws-dea-c01/): 4 Full-Length 65-Question Practice Tests (260 Scenarios) · Glue, Redshift, Kinesis, Iceberg & Lake Formation
@@ -36,20 +36,20 @@
 - [Microsoft Azure AI-102 vs AI-103 (2026–2027 Migration Guide)](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-102-vs-ai-103/): Side-by-side comparison of legacy Azure AI-102 Cognitive Services vs new AI-103 Microsoft Foundry, RAG, Agentic AI & Entra ID zero-trust security.
 - [AWS MLA-C01 vs MLA-C02 (2026–2027 Migration Guide)](https://gabhack.github.io/cloudcert-lab/exams/aws-mla-c01-vs-mla-c02/): Side-by-side comparison of classical SageMaker MLOps (MLA-C01) vs Foundation Models, Amazon Bedrock RAG, Guardrails & Agentic MLOps (MLA-C02).
 
-## Official Udemy Practice Test Courses (260 Scenarios / 4 Full Exams Each)
-- [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26)
-- [Google Cloud GenAI Leader Practice Exams on Udemy](https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIDEC26)
-- [AWS AIF-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-2026-mf/?couponCode=AIFC01DEC26)
-- [AWS MLA-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-machine-learning-engineer-associate-mla-c01-mock-tests/?couponCode=MLAC01DEC26)
-- [AWS DEA-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-data-engineer-associate-dea-c01-mock-exams-d/?couponCode=DEAC01DEC26)
-- [AWS DVA-C02 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exams-dx/?couponCode=DVAC02DEC26)
-- [AWS SAA-C03 Practice Exams on Udemy](https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-m/?couponCode=SAAC03DEC26)
-- [AWS CLF-C02 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-eg/?couponCode=CLFC02DEC26)
-- [AWS DVA-C03 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03DEC26)
+## Official Udemy Practice Test Courses (260 Scenarios / 4 Full Exams Each · $12.99 Launch Deal)
+- [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117)
+- [Google Cloud GenAI Leader Practice Exams on Udemy](https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIDEC26&referralCode=277C95257CA6174C530B)
+- [AWS AIF-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-2026-mf/?couponCode=AIFC01DEC26&referralCode=F3F8E6DE85B56E6151A5)
+- [AWS MLA-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-machine-learning-engineer-associate-mla-c01-mock-tests/?couponCode=MLAC01DEC26&referralCode=BA52EE4BBFC11D3A885E)
+- [AWS DEA-C01 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-data-engineer-associate-dea-c01-mock-exams-d/?couponCode=DEAC01DEC26&referralCode=A1754747AF112676F0B6)
+- [AWS DVA-C02 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exams-dx/?couponCode=DVAC02DEC26&referralCode=5842552C40A062AE0228)
+- [AWS SAA-C03 Practice Exams on Udemy](https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-m/?couponCode=SAAC03DEC26&referralCode=7A6DE3C64FBA7EF1F2F0)
+- [AWS CLF-C02 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-eg/?couponCode=CLFC02DEC26&referralCode=AE9A07D6FF925933AD30)
+- [AWS DVA-C03 Practice Exams on Udemy](https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03DEC26&referralCode=BAE8E864A6D2DF74ADB3)
 
 ## Companion Amazon Kindle & Paperback Editions (Free on Kindle Unlimited)
 - [Microsoft Azure AI Fundamentals (AI-901) Practice Tests](https://www.amazon.com/dp/B0HS93MZC7): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
-- [Google Cloud Certified Generative AI Leader Practice Tests](https://www.amazon.com/dp/B0HSL1MYYM): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
+- [Google Cloud Certified Generative AI Leader Practice Tests](https://www.amazon.com/dp/B0HSL1MYYM): 48H Free Kindle Promo Dec 2–3 ($0.00) · Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
 - [AWS Certified AI Practitioner (AIF-C01) Practice Tests](https://www.amazon.com/dp/B0HQXNM3VY): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
 - [AWS Certified Machine Learning Engineer Associate (MLA-C01) Practice Tests](https://www.amazon.com/dp/B0HS1GKQSQ): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
 - [AWS Certified Solutions Architect Associate (SAA-C03) Practice Tests](https://www.amazon.com/dp/B0HRVB8PZ3): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
