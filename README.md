@@ -35,9 +35,10 @@ Interactive, zero-login **Multi-Cloud & AI Certification Practice Exam Simulator
 - **Deep Technical Rationales:** Every question explains why the correct architecture succeeds, why every distractor fails, a **Real-World Production Use Case**, and a high-speed **Exam Hack**.
 - **Pro All-Access Vault (`$19.99` One-Time — Zero Subscription):** Unlocks all **2,860 scenarios (44 full-length mocks)** in-browser + downloadable offline HTML bundle + **Master Exam Hacks Cheat Sheets PDF** via [Gumroad](https://gabbler407.gumroad.com/l/cloudcert-lab-pro).
 - **Companion Amazon Kindle & Print Editions (Free on Kindle Unlimited):** [AWS Certification Practice Exams Series by Gabriel N.](https://www.amazon.com/author/gabrieln)
-- **TuringTec Agent Studio (4 Live B2B AI Agent Sandboxes + 15 n8n Workflows + MCP Servers):** [TuringTec Agent Studio](https://gabhack.github.io/turingtec-agent-studio/) · [aws-finops-guard Open-Core CLI + MCP](https://github.com/gabhack/aws-finops-guard)
+- **TuringTec Agent Studio (4 Live B2B AI Agent Sandboxes + 15 n8n Workflows + MCP Servers):** [TuringTec Agent Studio](https://gabhack.github.io/turingtec-agent-studio/) · [aws-finops-guard Open-Core CLI + MCP](https://github.com/gabhack/aws-finops-guard) · [Apify Cloud & FinOps MCP Suite](https://github.com/gabhack/apify-cloud-mcp-suite)
 
 ### 2026–2027 Comparison & Migration Guides
+- [AWS SAP-C02 vs SAP-C03 (Nov 17, 2026 5-Domain Blueprint & Migration Guide)](https://gabhack.github.io/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/)
 - [2026–2027 Cloud & AI Certification Study Plan Generator & 3-Click Path Finder](https://gabhack.github.io/cloudcert-lab/exams/cloud-cert-study-plan-generator-2026/)
 - [Microsoft Azure AI-102 vs AI-103 (Microsoft Foundry, RAG & Agents Migration Guide)](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-102-vs-ai-103/)
 - [AWS MLA-C01 vs MLA-C02 (Amazon Bedrock, RAG & Agentic MLOps Migration Guide)](https://gabhack.github.io/cloudcert-lab/exams/aws-mla-c01-vs-mla-c02/)

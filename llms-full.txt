@@ -260,3 +260,13 @@ Amazon Kindle Unlimited Companion Books ($0 on KU / $2.99 eBook): https://www.am
 - Free Interactive Simulator (15 Qs): https://gabhack.github.io/cloudcert-lab/?exam=aws-aip-c01&mode=study
 - Exam Format: 180 minutes · Passing Bar 75% · 4 Full 65-Q Mocks (260 Pro Qs)
 - Blueprint Domains: FM Integration & Data Compliance (31%), Implementation & Integration (26%), AI Safety & Governance (20%), Operational Efficiency & FinOps (12%), Testing & Evaluation (11%).
+
+### AWS SAP-C02 vs SAP-C03 (Launched Nov 17, 2026 · $300 Exam)
+- Guide & 3 Pro Scenarios: https://gabhack.github.io/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/
+- Exam Format: 75 questions (65 scored + 10 unscored) · 180 minutes · Passing Bar 720/1000 · $300 USD
+- 5 Official Domains: Architecture Design & Implementation (25%), Security, Compliance & Governance (25%), Cost-Optimized Architecture Design (15%), Resilience, Migration & Business Continuity (15%), Operational Excellence & Automation (20%).
+- Key Nov 2026 Additions: AWS VPC Lattice, Amazon ECS Service Connect, Amazon Bedrock & Agentic RAG + Guardrails + Prompt Caching, Post-Quantum KMS (ML-DSA / ML-KEM), AWS Fault Injection Service (FIS), AWS Resilience Hub, and Route 53 Application Recovery Controller (ARC).
+
+### Open-Source MCP Tools & FinOps Extensions
+- Apify Cloud, FinOps & Publishing MCP Server Suite: https://github.com/gabhack/apify-cloud-mcp-suite (`cloud-cert-intelligence-mcp`, `cloud-finops-cost-estimator-mcp`, `indie-publishing-seo-audit-mcp`)
+- AWS FinOps & LLM Guard CLI + MCP: https://github.com/gabhack/aws-finops-guard
