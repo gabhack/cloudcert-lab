@@ -32,9 +32,9 @@ const KDP_COMPANIONS = {
     badge: "FREE on Kindle Unlimited ($2.99 eBook)",
   },
   "aws-dva-c03": {
-    title: "AWS Certification Practice Exams Series (2026–2027 Editions)",
-    url: "https://www.amazon.com/author/gabrieln",
-    badge: "AWS Associate Series · Free on Kindle Unlimited",
+    title: "AWS Certified Developer – Associate (DVA-C03) Practice Tests (2026–2027)",
+    url: "https://www.amazon.com/dp/B0HTK8KRM5",
+    badge: "NEW DEC 2026 · FREE on Kindle Unlimited ($2.99 eBook · Paperback $16.99)",
   },
   "aws-dva-c02": {
     title: "AWS Certification Practice Exams Series (2026–2027 Editions)",
@@ -42,9 +42,9 @@ const KDP_COMPANIONS = {
     badge: "AWS Associate Series · Free on Kindle Unlimited",
   },
   "aws-dea-c01": {
-    title: "AWS Certification Practice Exams Series (2026–2027 Editions)",
-    url: "https://www.amazon.com/author/gabrieln",
-    badge: "AWS Associate Series · Free on Kindle Unlimited",
+    title: "AWS Certified Data Engineer – Associate (DEA-C01) Practice Tests (2026–2027)",
+    url: "https://www.amazon.com/dp/B0GX51KRYL",
+    badge: "FREE on Kindle Unlimited ($2.99 eBook · Paperback $16.99)",
   },
   "azure-ai-901": {
     title: "Microsoft Azure AI Fundamentals (AI-901) Practice Tests",
@@ -665,7 +665,7 @@ function finishExam() {
          </p>
          ${weakest ? `<div class="cro-gap-alert">
            <strong>Biggest Exam Risk Detected:</strong> ${escapeHtml(weakest.dom)} (<strong>${weakest.dpct}%</strong> · ${weakest.ok}/${weakest.total} correct).
-           Full Pro Mocks 1–4 drill every subdomain with production use cases and Exam Hacks.
+           Full Pro Mocks 1–4 drill every subdomain with production use cases and Exam Hacks — <a href="${CONFIG.CHECKOUT_URL}" style="font-weight:700;">unlock all ${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios for $19.99</a> or <a href="${kdp.url}" target="_blank" rel="noopener">study the companion Kindle book (KU $0)</a>.
          </div>` : ""}
          <div class="cro-teaser-grid">
            <div class="cro-teaser-locked">
@@ -1330,18 +1330,18 @@ function renderPromoBanner() {
   } else if (now < dec3EndMs) {
     el.innerHTML = `
       <div>
-        <span class="badge badge-brand">48H FREE KINDLE PROMO (DEC 2–3) · $0.00 + NEW DVA-C03 LIVE</span>
-        <div style="font-weight:700; margin-top:0.25rem;">Google Cloud Generative AI Leader Practice Tests Kindle eBook is FREE ($0) Dec 2–3 + New AWS DVA-C03 Live</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="exams/gcp-genai-leader/">GCP GenAI Leader Guide</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
+        <span class="badge badge-brand">FINAL HOURS TODAY (ENDS DEC 3) · $0.00 KINDLE + NEW DVA-C03 LIVE</span>
+        <div style="font-weight:700; margin-top:0.25rem;">Google Cloud GenAI Leader Kindle eBook is FREE ($0) Until Tonight + New AWS DVA-C03 Book &amp; Simulator Live</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">New DVA-C03 Book (KU $0)</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
       </div>
-      <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HSL1MYYM" target="_blank" rel="noopener">Get Free Kindle Book ($0) →</a>
+      <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HSL1MYYM" target="_blank" rel="noopener">Get Free GCP Kindle ($0 Today) →</a>
     `;
   } else {
     el.innerHTML = `
       <div>
-        <span class="badge badge-brand">2026–2027 LIVE BLUEPRINTS · DVA-C03 · AZURE AI-103 · AWS AIP-C01 PRO</span>
-        <div style="font-weight:700; margin-top:0.25rem;">Practice 165 Free Questions Across 11 Updated Certifications + Free 33-Hack Exam Cheat Sheet</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">Guides: <a href="exams/aws-dva-c03/">New DVA-C03</a> · <a href="exams/azure-ai-103/">Azure AI-103</a> · <a href="exams/aws-aip-c01/">AWS AIP-C01 Pro</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
+        <span class="badge badge-brand">2026–2027 LIVE BLUEPRINTS · DVA-C03 · DEA-C01 · AZURE AI-103 · AWS AIP-C01 PRO</span>
+        <div style="font-weight:700; margin-top:0.25rem;">Practice 165 Free Questions Across 11 Updated Certifications + New DVA-C03 &amp; DEA-C01 Books on KU ($0)</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Guides: <a href="exams/aws-dva-c03/">New DVA-C03</a> · <a href="exams/azure-ai-103/">Azure AI-103</a> · <a href="exams/aws-aip-c01/">AWS AIP-C01 Pro</a> · <a href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">DVA-C03 Kindle (KU $0)</a></div>
       </div>
       <a class="btn btn-primary" href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs) →</a>
     `;
