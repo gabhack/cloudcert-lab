@@ -1069,7 +1069,7 @@ function renderFlashcard() {
              </div>`
           : `<button class="btn btn-primary" type="button" id="btnFlashReveal">Reveal Answer &amp; Exam Hack</button>`
       }
-      <a class="btn btn-ghost" href="${CONFIG.CHECKOUT_URL}">Get All 225 Hacks PDF ($19.99) →</a>
+      <a class="btn btn-ghost" href="${CONFIG.CHECKOUT_URL}">Get All 275 Hacks PDF ($19.99) →</a>
     </div>
   `;
 

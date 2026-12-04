@@ -46,7 +46,7 @@ Amazon Kindle Unlimited Companion Books ($0 on KU / $2.99 eBook): https://www.am
 - Free Interactive Simulator (15 Qs): https://gabhack.github.io/cloudcert-lab/?exam=aws-aif-c01&mode=study
 - Free Flashcards: https://gabhack.github.io/cloudcert-lab/?exam=aws-aif-c01&mode=flashcards
 - Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-2026-mf/?couponCode=AIFC01DEC26&referralCode=F3F8E6DE85B56E6151A5
-- Companion Amazon Book: https://www.amazon.com/dp/B0HQXNM3VY (Kindle Unlimited $0.00 · eBook $2.99 · Paperback $9.99)
+- Companion Amazon Book: https://www.amazon.com/dp/B0HQXNM3VY (Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99)
 - Exam Format: 90 minutes · Passing Bar 70% · 4 Full 65-Q Mocks (260 Pro Qs)
 - Blueprint Domains:
   - Domain 1: Fundamentals of AI and ML
@@ -132,7 +132,7 @@ Amazon Kindle Unlimited Companion Books ($0 on KU / $2.99 eBook): https://www.am
 - Free Interactive Simulator (15 Qs): https://gabhack.github.io/cloudcert-lab/?exam=aws-clf-c02&mode=study
 - Free Flashcards: https://gabhack.github.io/cloudcert-lab/?exam=aws-clf-c02&mode=flashcards
 - Official Udemy Course (260 Qs · $12.99 Launch Coupon): https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-eg/?couponCode=CLFC02DEC26&referralCode=AE9A07D6FF925933AD30
-- Companion Amazon Book: https://www.amazon.com/dp/B0HQ8ZT44Y (Kindle Unlimited $0.00 · eBook $2.99 · Paperback $12.49)
+- Companion Amazon Book: https://www.amazon.com/dp/B0HQ8ZT44Y (Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99)
 - Exam Format: 90 minutes · Passing Bar 70% · 4 Full 65-Q Mocks (260 Pro Qs)
 - Blueprint Domains:
   - Domain 1: Cloud Concepts
