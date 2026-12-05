@@ -1331,6 +1331,9 @@ function renderPromoBanner() {
   const dvaLaunchMs = Date.parse("2026-12-01T00:00:00Z");
   const dec1EndMs = Date.parse("2026-12-02T08:00:00Z");
   const dec3EndMs = Date.parse("2026-12-04T08:00:00Z");
+  const dec6StartMs = Date.parse("2026-12-06T08:00:00Z");
+  const dec7EndMs = Date.parse("2026-12-08T08:00:00Z");
+  const dec9EndMs = Date.parse("2026-12-10T08:00:00Z");
   const daysToDva = Math.ceil((dvaLaunchMs - now) / 86400000);
 
   if (daysToDva > 0 && daysToDva <= 14) {
@@ -1359,6 +1362,24 @@ function renderPromoBanner() {
         <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">New DVA-C03 Book (KU $0)</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
       </div>
       <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HSL1MYYM" target="_blank" rel="noopener">Get Free GCP Kindle ($0 Today) →</a>
+    `;
+  } else if (now >= dec6StartMs && now < dec7EndMs) {
+    el.innerHTML = `
+      <div>
+        <span class="badge badge-brand">48H FREE KINDLE PROMO (DEC 6–7) · $0.00 · NEW AWS DVA-C03</span>
+        <div style="font-weight:700; margin-top:0.25rem;">AWS Developer Associate (DVA-C03) Practice Tests Kindle eBook is FREE ($0) Dec 6–7 (260 Scenarios + 150 Q&amp;As)</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="exams/aws-dva-c03/">DVA-C03 Blueprint Guide</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
+      </div>
+      <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">Get Free DVA-C03 Kindle ($0) →</a>
+    `;
+  } else if (now >= dec7EndMs && now < dec9EndMs) {
+    el.innerHTML = `
+      <div>
+        <span class="badge badge-brand">48H FREE KINDLE PROMO (DEC 8–9) · $0.00 · AWS DEA-C01</span>
+        <div style="font-weight:700; margin-top:0.25rem;">AWS Data Engineer Associate (DEA-C01) Practice Tests Kindle eBook is FREE ($0) Dec 8–9 (260 Scenarios + Lakehouse Guide)</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dea-c01&mode=study">Try DEA-C01 Free (15 Qs)</a> · <a href="exams/aws-dea-c01/">DEA-C01 Blueprint Guide</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
+      </div>
+      <a class="btn btn-primary" href="https://www.amazon.com/dp/B0GX51KRYL" target="_blank" rel="noopener">Get Free DEA-C01 Kindle ($0) →</a>
     `;
   } else {
     el.innerHTML = `
