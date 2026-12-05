@@ -10,6 +10,18 @@ const CONFIG = {
   LICENSE_API_URL: "",
 };
 
+function getCheckoutUrl(medium, certSlug) {
+  const base = CONFIG.CHECKOUT_URL;
+  const sep = base.includes("?") ? "&" : "?";
+  const params = [
+    "utm_source=cloudcert_lab",
+    `utm_medium=${encodeURIComponent(medium || "app")}`,
+    "utm_campaign=pro_vault_2026",
+  ];
+  if (certSlug) params.push(`utm_content=${encodeURIComponent(certSlug)}`);
+  return `${base}${sep}${params.join("&")}`;
+}
+
 const KDP_COMPANIONS = {
   "aws-clf-c02": {
     title: "AWS Certified Cloud Practitioner (CLF-C02) Practice Exams (410 Qs)",
@@ -189,6 +201,12 @@ function showView(viewId) {
     const el = $(v);
     if (el) el.classList.toggle("hidden", v !== viewId);
   });
+  const sticky = $("stickyCroBar");
+  if (sticky) {
+    const hideSticky = viewId === "viewRunner" || STATE.isPro;
+    sticky.classList.toggle("hidden", hideSticky);
+    document.body.classList.toggle("has-sticky-cro", !hideSticky);
+  }
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -238,6 +256,10 @@ function updatePlanUI() {
     badge.className = "badge badge-success";
     btnTop.textContent = tr("btn_pro_active");
     btnTop.className = "btn btn-success";
+    if ($("stickyCroBar")) {
+      $("stickyCroBar").classList.add("hidden");
+      document.body.classList.remove("has-sticky-cro");
+    }
   } else {
     badge.textContent = tr("plan_free");
     badge.className = "badge badge-neutral";
@@ -411,7 +433,7 @@ function openCertDetail(slug) {
           .join("")}
         <div style="margin-top:0.75rem; font-size:var(--fs-sm); color:var(--muted); display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
           <span>Full <strong>Master Cheat Sheets PDF</strong> + Offline ZIP included in Pro Vault ($19.99).</span>
-          <a class="btn btn-primary" href="${CONFIG.CHECKOUT_URL}">Get Full PDF + 2,860 Qs →</a>
+          <a class="btn btn-primary" href="${getCheckoutUrl("cert_detail", cert.slug)}">Get Full PDF + 2,860 Qs →</a>
         </div>
       `;
     })
@@ -654,18 +676,19 @@ function finishExam() {
   const examFee = CERT_EXAM_FEES[STATE.activeCert.slug] || 150;
   const retakeSavingsPct = Math.round((1 - 19.99 / examFee) * 100);
 
+  const upsellCheckoutUrl = getCheckoutUrl("results_upsell", STATE.activeCert.slug);
   const upsellBanner = !STATE.isPro
     ? `<div class="cro-paywall">
          <span class="badge badge-brand">PRO ALL-ACCESS VAULT · $549 VALUE → $19.99 (96% OFF)</span>
          <span class="badge badge-warning" style="margin-left:0.35rem;">RETAKE PROTECTION: $${examFee} EXAM FEE VS $19.99 (${retakeSavingsPct}% CHEAPER THAN 1 RETAKE)</span>
-         <h3>${passed ? `Lock In Your ${escapeHtml(STATE.activeCert.code)} First-Try Pass` : `Close Your ${escapeHtml(STATE.activeCert.code)} Score Gap Before Risking a $${examFee} Retake`}</h3>
+         <h3>${passed ? tr("results_upsell_title_pass", { code: escapeHtml(STATE.activeCert.code) }) : tr("results_upsell_title_fail", { code: escapeHtml(STATE.activeCert.code), fee: examFee })}</h3>
          <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
            You just completed the 15-question Free Diagnostic (<strong>${pct}%</strong>). Instead of $49.99 per course or paying <strong>$${examFee} USD</strong> for an exam retake, unlock the remaining
            <strong>${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios</strong> plus all 10 other AWS, Azure &amp; Google Cloud exams (<strong>2,860 scenarios · 44 timed mocks + Master Cheat Sheets PDF</strong>) for one single $19.99 payment.
          </p>
          ${weakest ? `<div class="cro-gap-alert">
            <strong>Biggest Exam Risk Detected:</strong> ${escapeHtml(weakest.dom)} (<strong>${weakest.dpct}%</strong> · ${weakest.ok}/${weakest.total} correct).
-           Full Pro Mocks 1–4 drill every subdomain with production use cases and Exam Hacks — <a href="${CONFIG.CHECKOUT_URL}" style="font-weight:700;">unlock all ${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios for $19.99</a> or <a href="${kdp.url}" target="_blank" rel="noopener">study the companion Kindle book (KU $0)</a>.
+           Full Pro Mocks 1–4 drill every subdomain with production use cases and Exam Hacks — <a href="${upsellCheckoutUrl}" style="font-weight:700;">unlock all ${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios for $19.99</a> or <a href="${kdp.url}" target="_blank" rel="noopener">study the companion Kindle book (KU $0)</a>.
          </div>` : ""}
          <div class="cro-teaser-grid">
            <div class="cro-teaser-locked">
@@ -714,10 +737,11 @@ function finishExam() {
            </table>
          </div>
          <div style="display:flex; gap:0.65rem; flex-wrap:wrap; align-items:center; margin-top:0.85rem;">
-           <a class="btn btn-primary" href="${CONFIG.CHECKOUT_URL}">
-             Protect $${examFee} Exam Fee — Unlock 2,860 Qs ($19.99) →
+           <a class="btn btn-primary" href="${upsellCheckoutUrl}">
+             ${tr("results_upsell_cta", { fee: examFee })}
            </a>
-           <button class="btn" type="button" id="btnResultUnlock">Already Have a Key? Activate</button>
+           <button class="btn" type="button" id="btnResultUnlock">${tr("p2_activate")}</button>
+           <a class="btn btn-ghost" href="exams/${escapeHtml(STATE.activeCert.slug)}/">${tr("results_guide_cta", { code: escapeHtml(STATE.activeCert.code) })}</a>
            <a class="btn btn-ghost" href="exams/cloud-ai-exam-costs-passing-scores-2026/">Compare Exam Costs &amp; Pass Bars</a>
            ${udemyUrl ? `<a class="btn btn-ghost" href="${escapeHtml(udemyUrl)}" target="_blank" rel="noopener">Or Buy ${escapeHtml(STATE.activeCert.code)} on Udemy ($12.99 Deal) →</a>` : ""}
          </div>
@@ -741,7 +765,7 @@ function finishExam() {
   $("resultsCard").innerHTML = `
     <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap;">
       <div>
-        <span class="badge ${passed ? "badge-success" : "badge-danger"}">${passed ? "PASSING SCORE" : "BELOW PASSING BAR"}</span>
+        <span class="badge ${passed ? "badge-success" : "badge-danger"}">${passed ? tr("results_pass") : tr("results_fail")}</span>
         <h2 style="margin:0.4rem 0 0.2rem;">${escapeHtml(STATE.examLabel)}</h2>
         <div style="color:var(--muted); font-size:var(--fs-sm);">
           Score: <strong>${pct}%</strong> (${correctCount}/${total} correct) · Required: ${STATE.activeCert.pass_pct}% · Time: ${formatTime(STATE.elapsedSeconds)}
@@ -1025,7 +1049,7 @@ function renderFlashcard() {
       <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
         <button class="btn btn-primary" type="button" id="btnFlashRestart">Practice Deck Again</button>
         <button class="btn" type="button" id="btnFlashTimed">Take Timed 15-Q Test</button>
-        ${!STATE.isPro ? `<a class="btn btn-primary" href="${CONFIG.CHECKOUT_URL}">Unlock All 2,860 Qs ($19.99) →</a>` : ""}
+        ${!STATE.isPro ? `<a class="btn btn-primary" href="${getCheckoutUrl("flashcards_complete", cert.slug)}">Unlock All 2,860 Qs ($19.99) →</a>` : ""}
         <a class="btn btn-ghost" href="${escapeHtml(kdp.url)}" target="_blank" rel="noopener">Amazon Book →</a>
         ${udemyUrl ? `<a class="btn btn-ghost" href="${escapeHtml(udemyUrl)}" target="_blank" rel="noopener">Udemy ($12.99 Launch Deal) →</a>` : ""}
       </div>
@@ -1069,7 +1093,7 @@ function renderFlashcard() {
              </div>`
           : `<button class="btn btn-primary" type="button" id="btnFlashReveal">Reveal Answer &amp; Exam Hack</button>`
       }
-      <a class="btn btn-ghost" href="${CONFIG.CHECKOUT_URL}">Get All 275 Hacks PDF ($19.99) →</a>
+      <a class="btn btn-ghost" href="${getCheckoutUrl("flashcards", cert.slug)}">Get All 275 Hacks PDF ($19.99) →</a>
     </div>
   `;
 
@@ -1106,7 +1130,7 @@ function renderFlashcard() {
 }
 
 function openProModal() {
-  $("btnBuyProLink").href = CONFIG.CHECKOUT_URL;
+  $("btnBuyProLink").href = getCheckoutUrl("modal", STATE.activeCert ? STATE.activeCert.slug : "");
   $("licenseInput").value = STATE.licenseKey;
   $("licenseMsg").textContent = STATE.isPro ? tr("modal_msg_active") : tr("modal_msg_prompt");
   $("modalPro").classList.remove("hidden");
@@ -1286,7 +1310,7 @@ function initReadinessCalculator(preselectSlug) {
       </div>
       <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
         <button class="btn btn-primary" type="button" id="btnCalcStartFree">${tr("calc_btn_free")}</button>
-        <a class="btn" href="${CONFIG.CHECKOUT_URL}">${tr("calc_btn_pro", { fee: opt.fee })}</a>
+        <a class="btn" href="${getCheckoutUrl("calculator", opt.slug)}">${tr("calc_btn_pro", { fee: opt.fee })}</a>
         <a class="btn btn-ghost" href="${escapeHtml(opt.guidePath)}">${tr("calc_btn_guide")}</a>
       </div>
     `;
@@ -1423,6 +1447,14 @@ async function init() {
   $("btnHeroPro").onclick = openProModal;
   if ($("btnHeroQuickStart")) {
     $("btnHeroQuickStart").onclick = () => {
+      const el = $("catalogAnchor");
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+  }
+  if ($("btnStickyFree")) {
+    $("btnStickyFree").onclick = () => {
+      renderCatalog();
+      showView("viewCatalog");
       const el = $("catalogAnchor");
       if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
     };
