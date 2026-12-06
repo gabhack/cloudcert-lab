@@ -34,7 +34,7 @@ Interactive, zero-login **Multi-Cloud & AI Certification Practice Exam Simulator
 - **Real Exam Pacing & Domain Diagnostics:** Timed Exam Mode (`90`–`180` min) + Study Mode with instant explanations and automatic weakest-domain risk detection.
 - **Deep Technical Rationales:** Every question explains why the correct architecture succeeds, why every distractor fails, a **Real-World Production Use Case**, and a high-speed **Exam Hack**.
 - **Pro All-Access Vault (`$19.99` One-Time — Zero Subscription):** Unlocks all **2,860 scenarios (44 full-length mocks)** in-browser + downloadable offline HTML bundle + **Master Exam Hacks Cheat Sheets PDF** via [Gumroad](https://gabbler407.gumroad.com/l/cloudcert-lab-pro).
-- **Companion Amazon Kindle & Print Editions (Free on Kindle Unlimited):** [AWS Certification Practice Exams Series by Gabriel N.](https://www.amazon.com/author/gabrieln)
+- **Companion Amazon Kindle & Print Editions (Free on Kindle Unlimited):** [AWS & Multi-Cloud Practice Exams Series by Gabriel N.](https://www.amazon.com/author/gabrieln) · [Building Production MCP Servers & Self-Hosted AI Agents (Python & n8n Handbook)](https://www.amazon.com/dp/B0HTKF39YF)
 - **TuringTec Agent Studio (4 Live B2B AI Agent Sandboxes + 15 n8n Workflows + MCP Servers):** [TuringTec Agent Studio](https://gabhack.github.io/turingtec-agent-studio/) · [aws-finops-guard Open-Core CLI + MCP](https://github.com/gabhack/aws-finops-guard) · [Apify Cloud & FinOps MCP Suite](https://github.com/gabhack/apify-cloud-mcp-suite)
 
 ### 2026–2027 Comparison & Migration Guides

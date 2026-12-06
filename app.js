@@ -746,9 +746,10 @@ function finishExam() {
            ${udemyUrl ? `<a class="btn btn-ghost" href="${escapeHtml(udemyUrl)}" target="_blank" rel="noopener">Or Buy ${escapeHtml(STATE.activeCert.code)} on Udemy ($12.99 Deal) →</a>` : ""}
          </div>
          <div class="cro-trust-row">
-           <span>✓ Zero Monthly Subscription</span>
-           <span>✓ Instant Key Delivery via Gumroad</span>
-           <span>✓ Lifetime 2026–2027 Updates</span>
+           <span>${tr("trust_guarantee")}</span>
+           <span>${tr("trust_no_sub")}</span>
+           <span>${tr("trust_instant")}</span>
+           <span>${tr("trust_updates")}</span>
          </div>
        </div>`
     : "";

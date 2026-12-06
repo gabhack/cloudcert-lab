@@ -64,6 +64,28 @@
         ]
       },
       {
+        "@type": "Course",
+        "name": "CloudCert Lab en Español — Preparación de Certificaciones Cloud e IA 2026–2027",
+        "description": "Simulador interactivo con 11 certificaciones oficiales 2026-2027 de AWS, Microsoft Azure (AI-103, AI-901) y Google Cloud (GenAI Leader): 165 preguntas gratis y 2,860 escenarios en la Bóveda Pro.",
+        "provider": {
+          "@type": "Organization",
+          "name": "CloudCert Lab",
+          "sameAs": "https://gabhack.github.io/cloudcert-lab/es/"
+        },
+        "hasCourseInstance": {
+          "@type": "CourseInstance",
+          "courseMode": "online",
+          "courseWorkload": "PT15H"
+        },
+        "offers": {
+          "@type": "Offer",
+          "category": "Paid",
+          "price": "19.99",
+          "priceCurrency": "USD",
+          "url": "https://gabbler407.gumroad.com/l/cloudcert-lab-pro"
+        }
+      },
+      {
         "@type": "FAQPage",
         "inLanguage": "es",
         "mainEntity": [
@@ -151,7 +173,7 @@
   </header>
 
   <main class="container">
-    <div class="kdp-cross-sell" style="margin-top:0; margin-bottom:1rem; background:var(--brand-soft); border-color:var(--brand);">
+    <div id="promoBannerEs" class="kdp-cross-sell" style="margin-top:0; margin-bottom:1rem; background:var(--brand-soft); border-color:var(--brand);">
       <div>
         <span class="badge badge-brand">BLUEPRINTS 2026–2027 · AZURE AI-103, AWS AIP-C01 PRO Y DVA-C03 (DIC 2026)</span>
         <div style="font-weight:700; margin-top:0.25rem;">Interfaz en español + terminología técnica oficial de AWS, Azure y Google Cloud</div>
@@ -555,6 +577,8 @@
           <h4>Bóveda Pro, Libros y Ecosistema TuringTec</h4>
           <ul>
             <li><a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab_es&amp;utm_medium=es_landing&amp;utm_campaign=pro_vault_2026&amp;utm_content=home_es" rel="noopener">Desbloquear 2,860 Escenarios Pro ($19.99 Pago Único)</a></li>
+            <li><a href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">Manual: Building Production MCP Servers &amp; AI Agents (Python &amp; n8n · KU $0)</a></li>
+            <li><a href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">Libro AWS DVA-C03 Practice Tests (Promo $0 Dic 6–7 · KU $0)</a></li>
             <li><a href="https://www.amazon.com/author/gabrieln" target="_blank" rel="noopener">Serie de Libros en Amazon Kindle (Gratis con KU)</a></li>
             <li><a href="https://gabhack.github.io/turingtec-agent-studio/es/" target="_blank" rel="noopener">TuringTec Agent Studio (Agentes IA B2B en Español)</a></li>
             <li><a href="https://github.com/gabhack/aws-finops-guard" target="_blank" rel="noopener">AWS FinOps &amp; LLM Guard (CLI + MCP Open-Core)</a></li>
@@ -582,6 +606,32 @@
 
   <script>
     (function () {
+      const promoEl = document.getElementById("promoBannerEs");
+      if (promoEl) {
+        const now = Date.now();
+        const dec6StartMs = Date.parse("2026-12-06T08:00:00Z");
+        const dec7EndMs = Date.parse("2026-12-08T08:00:00Z");
+        const dec9EndMs = Date.parse("2026-12-10T08:00:00Z");
+        if (now >= dec6StartMs && now < dec7EndMs) {
+          promoEl.innerHTML = `
+            <div>
+              <span class="badge badge-brand">PROMO GRATIS 48H (DIC 6–7) · $0.00 KINDLE · NUEVO AWS DVA-C03</span>
+              <div style="font-weight:700; margin-top:0.25rem;">El libro Kindle AWS Developer Associate (DVA-C03) está GRATIS ($0.00) hoy y mañana (260 escenarios + 150 Q&amp;As)</div>
+              <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="../?exam=aws-dva-c03&amp;mode=study&amp;lang=es">Probar DVA-C03 Gratis (15 Preg.)</a> · <a href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">Nuevo Manual MCP &amp; AI Agents (KU $0)</a></div>
+            </div>
+            <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">Descargar DVA-C03 Gratis ($0) →</a>
+          `;
+        } else if (now >= dec7EndMs && now < dec9EndMs) {
+          promoEl.innerHTML = `
+            <div>
+              <span class="badge badge-brand">PROMO GRATIS 48H (DIC 8–9) · $0.00 KINDLE · AWS DEA-C01</span>
+              <div style="font-weight:700; margin-top:0.25rem;">El libro Kindle AWS Data Engineer Associate (DEA-C01) está GRATIS ($0.00) Dic 8–9 (260 escenarios)</div>
+              <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="../?exam=aws-dea-c01&amp;mode=study&amp;lang=es">Probar DEA-C01 Gratis (15 Preg.)</a> · <a href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">Manual MCP &amp; AI Agents (KU $0)</a></div>
+            </div>
+            <a class="btn btn-primary" href="https://www.amazon.com/dp/B0GX51KRYL" target="_blank" rel="noopener">Descargar DEA-C01 Gratis ($0) →</a>
+          `;
+        }
+      }
       let vendor = "ALL";
       const cards = Array.from(document.querySelectorAll("#certsGridEs .cert-card"));
       const search = document.getElementById("searchInputEs");

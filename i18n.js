@@ -118,6 +118,10 @@
       results_upsell_title_fail: "Close Your {code} Score Gap Before Risking a ${fee} Retake",
       results_upsell_cta: "Protect ${fee} Exam Fee — Unlock 2,860 Qs ($19.99) →",
       results_guide_cta: "{code} Study Guide",
+      trust_guarantee: "✓ 30-Day Pass Confidence Guarantee",
+      trust_no_sub: "✓ Zero Monthly Subscription",
+      trust_instant: "✓ Instant Key Delivery via Gumroad",
+      trust_updates: "✓ Lifetime 2026–2027 Updates",
     },
     es: {
       brand_sub: "AWS · Microsoft Azure · Google Cloud (2026–2027)",
@@ -230,6 +234,10 @@
       results_upsell_title_fail: "Cierra tu Brecha en {code} Antes de Arriesgar un Retake de ${fee}",
       results_upsell_cta: "Proteger Examen ${fee} — Desbloquear 2,860 Preg. ($19.99) →",
       results_guide_cta: "Guía de Estudio {code}",
+      trust_guarantee: "✓ Garantía de Confianza de Aprobación 30 Días",
+      trust_no_sub: "✓ Cero Suscripción Mensual",
+      trust_instant: "✓ Licencia Instantánea vía Gumroad",
+      trust_updates: "✓ Actualizaciones 2026–2027 Incluidas",
     },
   };
 
