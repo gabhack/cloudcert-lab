@@ -675,6 +675,16 @@ function finishExam() {
   const udemyUrl = getUdemyCompanion(STATE.activeCert.slug);
   const examFee = CERT_EXAM_FEES[STATE.activeCert.slug] || 150;
   const retakeSavingsPct = Math.round((1 - 19.99 / examFee) * 100);
+  const scoreGap = Math.max(0, STATE.activeCert.pass_pct - pct);
+  const isAiDevTrack = [
+    "aws-aip-c01",
+    "aws-dva-c03",
+    "aws-aif-c01",
+    "azure-ai-103",
+    "azure-ai-901",
+    "gcp-genai-leader",
+    "aws-mla-c01",
+  ].includes(STATE.activeCert.slug);
 
   const upsellCheckoutUrl = getCheckoutUrl("results_upsell", STATE.activeCert.slug);
   const upsellBanner = !STATE.isPro
@@ -687,9 +697,29 @@ function finishExam() {
            <strong>${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios</strong> plus all 10 other AWS, Azure &amp; Google Cloud exams (<strong>2,860 scenarios · 44 timed mocks + Master Cheat Sheets PDF</strong>) for one single $19.99 payment.
          </p>
          ${weakest ? `<div class="cro-gap-alert">
-           <strong>Biggest Exam Risk Detected:</strong> ${escapeHtml(weakest.dom)} (<strong>${weakest.dpct}%</strong> · ${weakest.ok}/${weakest.total} correct).
+           <strong>Biggest Exam Risk Detected:</strong> ${escapeHtml(weakest.dom)} (<strong>${weakest.dpct}%</strong> · ${weakest.ok}/${weakest.total} correct${scoreGap > 0 ? ` · <strong>−${scoreGap}% below ${STATE.activeCert.pass_pct}% pass bar</strong>` : ""}).
            Full Pro Mocks 1–4 drill every subdomain with production use cases and Exam Hacks — <a href="${upsellCheckoutUrl}" style="font-weight:700;">unlock all ${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios for $19.99</a> or <a href="${kdp.url}" target="_blank" rel="noopener">study the companion Kindle book (KU $0)</a>.
          </div>` : ""}
+         <div class="cro-blurred-wrap">
+           <div class="cro-blurred-head">
+             <span class="badge badge-brand">${tr("results_blur_badge")}</span>
+             <strong>${tr("results_blur_title", { remaining: remainingCertQs, code: escapeHtml(STATE.activeCert.code) })}</strong>
+           </div>
+           <div class="cro-blurred-grid" aria-hidden="true">
+             <div class="cro-blurred-card">
+               <strong>Mock 1 · ${weakest ? escapeHtml(weakest.dom) : escapeHtml(STATE.activeCert.code)} Trap #18</strong>
+               <p style="margin:0.3rem 0 0;">Production architecture pattern explaining why Option B eliminates single-region failover latency and cuts inference cost by 62% while satisfying least-privilege IAM...</p>
+             </div>
+             <div class="cro-blurred-card">
+               <strong>Exam Hack · ${escapeHtml(STATE.activeCert.code)} Distractor Filter</strong>
+               <p style="margin:0.3rem 0 0;">When a scenario pairs strict auditability with sub-second retrieval, reject managed notebook polling and pick native Guardrails + automated baseline drift checks...</p>
+             </div>
+           </div>
+           <div class="cro-blurred-overlay">
+             <span style="color:var(--muted);">Instant AES-256 browser unlock + Offline HTML ZIP + Master Cheat Sheets PDF (<strong>$19.99 once</strong>).</span>
+             <a class="btn btn-primary" href="${upsellCheckoutUrl}">${tr("results_blur_cta", { code: escapeHtml(STATE.activeCert.code) })}</a>
+           </div>
+         </div>
          <div class="cro-teaser-grid">
            <div class="cro-teaser-locked">
              <strong>🔒 4 Full 65-Question Mocks</strong>
@@ -761,7 +791,14 @@ function finishExam() {
          <div style="font-size:var(--fs-sm); color:var(--muted);">Prefer offline reading on Kindle, tablet, or paperback alongside the simulator?</div>
        </div>
        <a class="btn" href="${kdp.url}" target="_blank" rel="noopener">View on Amazon →</a>
-     </div>`;
+     </div>${isAiDevTrack ? `<div class="kdp-cross-sell" style="margin-top:0.65rem;">
+       <div>
+         <span class="badge badge-success">NEW 2026–2027 HANDBOOK · $2.99 KINDLE · FREE ON KINDLE UNLIMITED</span>
+         <div style="font-weight:700; margin-top:0.3rem;">Building Production MCP Servers &amp; Self-Hosted AI Agents (Python &amp; n8n)</div>
+         <div style="font-size:var(--fs-sm); color:var(--muted);">Go beyond exam theory: ship production Model Context Protocol servers, RAG pipelines, and autonomous workflows.</div>
+       </div>
+       <a class="btn" href="https://www.amazon.com/dp/B0HTKF39YF" target="_blank" rel="noopener">Get MCP Handbook ($2.99) →</a>
+     </div>` : ""}`;
 
   $("resultsCard").innerHTML = `
     <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap;">
