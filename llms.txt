@@ -5,10 +5,7 @@
 - Live Simulator (English): https://gabhack.github.io/cloudcert-lab/
 - Live Simulator (Español): https://gabhack.github.io/cloudcert-lab/es/
 - Complete Single-File Knowledge Pack (llms-full.txt): https://gabhack.github.io/cloudcert-lab/llms-full.txt
-- 28 Free Browser-Only AWS & LLM FinOps Calculators (IAM, Bedrock, EKS, RDS, VPC, Redshift/Athena): https://gabhack.github.io/aws-cloud-tools/
-- AWS AI SaaS Terraform Starter (FastAPI + Bedrock + ECS Fargate Graviton, MIT): https://github.com/gabhack/aws-ai-saas-terraform-starter
 - TuringTec Agent Studio (B2B AI Agents & MCP Kits — EN / ES): https://gabhack.github.io/turingtec-agent-studio/ | https://gabhack.github.io/turingtec-agent-studio/es/
-- Live 24/7 B2B AI Employees: https://turingagentes.com/
 - Apify Cloud, FinOps & SEO MCP Server Suite (Open-Source MCPs): https://github.com/gabhack/apify-cloud-mcp-suite
 - Pro All-Access Vault ($19.99 one-time, 2,860 questions + offline ZIP + Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
 - Companion Amazon Kindle / Paperback Series (Free on Kindle Unlimited): https://www.amazon.com/author/gabrieln
@@ -27,6 +24,7 @@
 - [AWS GenAI Developer Pro (AIP-C01) Practice Exam (15 Free / 260 Pro)](https://gabhack.github.io/cloudcert-lab/exams/aws-aip-c01/): 4 Full-Length 65-Question Mock Tests (260 Pro Scenarios · $300 Exam) · Bedrock Converse, RAG, Agents, Guardrails, FinOps & Eval
 
 ## 2026–2027 Exam Comparison & Migration Guides
+- [AWS ANS-C01 Retirement (Dec 31, 2026): No Replacement Exam](https://gabhack.github.io/cloudcert-lab/exams/aws-ans-c01-retirement-2026/): Transition guide for AWS Certified Advanced Networking – Specialty retiring Dec 31, 2026: SAA-C03 vs SAP-C03 vs AIP-C01 path + 3 free BGP/PrivateLink/VPC Lattice scenarios.
 - [AWS SAP-C02 vs SAP-C03 (Launched Nov 17, 2026)](https://gabhack.github.io/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/): Complete 5-domain blueprint (25%/25%/15%/15%/20%), VPC Lattice, Amazon Bedrock RAG & Guardrails, post-quantum KMS (ML-DSA/ML-KEM), AWS FIS, Resilience Hub & Route 53 ARC ($300 exam, 75 Qs, 180 min).
 - [AWS DVA-C02 vs DVA-C03 (New Dec 2026)](https://gabhack.github.io/cloudcert-lab/exams/aws-dva-c02-vs-dva-c03/): Side-by-side comparison of AWS Certified Developer Associate DVA-C02 vs new DVA-C03 (effective Dec 1, 2026): domain weight shifts, Amazon Q Developer, Bedrock Guardrails & Lambda SnapStart.
 - [Azure AI-901 vs AWS AIF-C01 vs GCP GenAI Leader](https://gabhack.github.io/cloudcert-lab/exams/ai-certifications-comparison-2026/): Compare the top 3 foundational Cloud & Generative AI certifications of 2026-2027: Microsoft Azure AI-901, AWS AIF-C01, and Google Cloud Generative AI Leader. Difficulty, domains & free practice tests.
