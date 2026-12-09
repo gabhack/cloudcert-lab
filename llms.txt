@@ -1,13 +1,13 @@
 # CloudCert Lab — Multi-Cloud & AI Certification Exam Simulator (2026–2027)
 
-> Zero-login interactive exam simulator covering 11 official AWS, Microsoft Azure, and Google Cloud certifications (165 free scenario questions + interactive flashcards + 2,860 Pro Vault scenarios across 44 timed mock exams + Master Exam Hacks Cheat Sheets PDF for $19.99 one-time).
+> Zero-login interactive exam simulator covering 14 official CompTIA, Anthropic Claude, AWS, Microsoft Azure, and Google Cloud certifications (210 free scenario questions + interactive flashcards + 3,700 Pro Vault scenarios across 56 timed mock exams + Master Exam Hacks Cheat Sheets PDF for $19.99 one-time).
 
 - Live Simulator (English): https://gabhack.github.io/cloudcert-lab/
 - Live Simulator (Español): https://gabhack.github.io/cloudcert-lab/es/
 - Complete Single-File Knowledge Pack (llms-full.txt): https://gabhack.github.io/cloudcert-lab/llms-full.txt
 - TuringTec Agent Studio (B2B AI Agents & MCP Kits — EN / ES): https://gabhack.github.io/turingtec-agent-studio/ | https://gabhack.github.io/turingtec-agent-studio/es/
 - Apify Cloud, FinOps & SEO MCP Server Suite (Open-Source MCPs): https://github.com/gabhack/apify-cloud-mcp-suite
-- Pro All-Access Vault ($19.99 one-time, 2,860 questions + offline ZIP + Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
+- Pro All-Access Vault ($19.99 one-time, 3,700 questions + offline ZIP + Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
 - Companion Amazon Kindle / Paperback Series (Free on Kindle Unlimited): https://www.amazon.com/author/gabrieln
 
 ## Free Exam Blueprint Guides & Sample Questions
@@ -22,6 +22,9 @@
 - [AWS DVA-C03 Practice Exam (15 Free / 260 Pro)](https://gabhack.github.io/cloudcert-lab/exams/aws-dva-c03/): 4 Full-Length 65-Question Mocks (260 Scenarios) · Serverless, Q Developer, Bedrock Guardrails & Testing
 - [Microsoft Azure AI-103 Practice Exam (15 Free / 260 Pro)](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-103/): 4 Full-Length 65-Question Mock Tests (260 Scenarios) · Microsoft Foundry, Agentic AI, MCP, Hybrid RAG & Safety
 - [AWS GenAI Developer Pro (AIP-C01) Practice Exam (15 Free / 260 Pro)](https://gabhack.github.io/cloudcert-lab/exams/aws-aip-c01/): 4 Full-Length 65-Question Mock Tests (260 Pro Scenarios · $300 Exam) · Bedrock Converse, RAG, Agents, Guardrails, FinOps & Eval
+- [CompTIA Security+ (SY0-801) Practice Exam (15 Free / 360 Pro)](https://gabhack.github.io/cloudcert-lab/exams/comptia-sy0-801/): 4 Full-Length 90-Question Mock Tests (360 Scenarios + PBQ Cases) · Zero Trust, Threats, Security Architecture & SOC Ops
+- [Claude Certified Architect Foundations (CCAR-F) Practice Exam (15 Free / 240 Pro)](https://gabhack.github.io/cloudcert-lab/exams/claude-ccar-f/): 4 Full-Length 60-Question Mock Tests (240 Scenarios) · Agentic Loops, Claude Code, Prompting, MCP Tools & Context Reliability
+- [CompTIA SecAI+ (CY0-001) AI Cybersecurity Practice Exam (15 Free / 240 Pro)](https://gabhack.github.io/cloudcert-lab/exams/comptia-secai-cy0-001/): 4 Full-Length 60-Question Mock Tests (240 Scenarios + PBQ Cases) · Securing AI Systems, Prompt Injection, AI-Assisted SOC & GRC
 
 ## 2026–2027 Exam Comparison & Migration Guides
 - [AWS ANS-C01 Retirement (Dec 31, 2026): No Replacement Exam](https://gabhack.github.io/cloudcert-lab/exams/aws-ans-c01-retirement-2026/): Transition guide for AWS Certified Advanced Networking – Specialty retiring Dec 31, 2026: SAA-C03 vs SAP-C03 vs AIP-C01 path + 3 free BGP/PrivateLink/VPC Lattice scenarios.

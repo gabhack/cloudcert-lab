@@ -65,13 +65,28 @@ const KDP_COMPANIONS = {
   },
   "azure-ai-103": {
     title: "Microsoft Azure AI-103 (AI & Agents) Practice Tests (2026–2027 Edition)",
-    url: "https://www.amazon.com/author/gabrieln",
-    badge: "Azure AI Engineer Series · Gabriel N. on Amazon",
+    url: "https://www.amazon.com/dp/B0HV81FR33",
+    badge: "NEW LIVE · FREE on Kindle Unlimited ($2.99 eBook)",
   },
   "aws-aip-c01": {
     title: "AWS Generative AI Developer – Professional (AIP-C01) Practice Tests (2026–2027)",
     url: "https://www.amazon.com/author/gabrieln",
     badge: "AWS Professional Series · Gabriel N. on Amazon",
+  },
+  "comptia-sy0-801": {
+    title: "CompTIA Security+ (SY0-801) & Multi-Cloud Security Series by Gabriel N.",
+    url: "https://www.amazon.com/author/gabrieln",
+    badge: "Cybersecurity Series · Free on Kindle Unlimited",
+  },
+  "claude-ccar-f": {
+    title: "Building Production MCP Servers & Self-Hosted AI Agents (Python & n8n)",
+    url: "https://www.amazon.com/dp/B0HTKF39YF",
+    badge: "Companion MCP & Claude Handbook · FREE on Kindle Unlimited ($2.99)",
+  },
+  "comptia-secai-cy0-001": {
+    title: "Building Production MCP Servers & AI Security Series by Gabriel N.",
+    url: "https://www.amazon.com/dp/B0HTKF39YF",
+    badge: "AI Engineering & Security · FREE on Kindle Unlimited",
   },
   "gcp-genai-leader": {
     title: "Google Cloud Certified Generative AI Leader Practice Tests",
@@ -309,7 +324,7 @@ function renderCatalog() {
           <div class="cert-head">
             <span class="badge badge-brand">${escapeHtml(c.vendor)} · ${escapeHtml(c.code)}</span>
             <span class="badge ${STATE.isPro ? "badge-success" : "badge-neutral"}">
-              ${STATE.isPro ? tr("cert_badge_pro") : tr("cert_badge_free")}
+              ${STATE.isPro ? tr("cert_badge_pro", { total: c.total_questions }) : tr("cert_badge_free", { total: c.total_questions })}
             </span>
           </div>
           <h3 class="cert-title">${escapeHtml(c.title)}</h3>
@@ -345,13 +360,14 @@ function openCertDetail(slug) {
     .map(([k, v]) => `<li><strong>${escapeHtml(v)}</strong></li>`)
     .join("");
 
+  const qPerMock = Math.round((cert.total_questions || 260) / (cert.exams || 4));
   const examCards = [1, 2, 3, 4]
     .map((examNum) => {
       const locked = !STATE.isPro;
       return `
         <div class="card" style="padding:1rem; background:var(--surface-2);">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
-            <strong>Mock Exam ${examNum} (65 Questions)</strong>
+            <strong>Mock Exam ${examNum} (${qPerMock} Questions)</strong>
             <span class="badge ${locked ? "badge-warning" : "badge-success"}">${locked ? "PRO" : "UNLOCKED"}</span>
           </div>
           <div style="font-size:var(--fs-sm); color:var(--muted); margin:0.35rem 0 0.8rem;">
@@ -388,7 +404,7 @@ function openCertDetail(slug) {
       <ul style="margin:0; padding-left:1.2rem; font-size:var(--fs-sm); color:var(--muted);">${domainRows}</ul>
     </div>
 
-    <h3 style="margin:1rem 0 0.7rem; font-size:1rem;">4 Full-Length Practice Exams (260 Total Scenarios)</h3>
+    <h3 style="margin:1rem 0 0.7rem; font-size:1rem;">4 Full-Length Practice Exams (${cert.total_questions || 260} Total Scenarios)</h3>
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:0.85rem;">
       ${examCards}
     </div>
@@ -402,7 +418,7 @@ function openCertDetail(slug) {
       <div>
         <span class="badge badge-info">${escapeHtml(getKdpCompanion(cert.slug).badge)}</span>
         <div style="font-weight:700; margin-top:0.3rem;">Study Offline or on Udemy: ${escapeHtml(getKdpCompanion(cert.slug).title)}</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">Get all 11 exams (2,860 Qs) for <strong>$19.99</strong> on Gumroad vs <strong>$49.99/course</strong> on Udemy, or read free with Kindle Unlimited.</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Get all 14 exams (3,700 Qs) for <strong>$19.99</strong> on Gumroad vs <strong>$49.99/course</strong> on Udemy, or read free with Kindle Unlimited.</div>
       </div>
       <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
         <a class="btn" href="${escapeHtml(getKdpCompanion(cert.slug).url)}" target="_blank" rel="noopener">Amazon Book →</a>
@@ -433,7 +449,7 @@ function openCertDetail(slug) {
           .join("")}
         <div style="margin-top:0.75rem; font-size:var(--fs-sm); color:var(--muted); display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
           <span>Full <strong>Master Cheat Sheets PDF</strong> + Offline ZIP included in Pro Vault ($19.99).</span>
-          <a class="btn btn-primary" href="${getCheckoutUrl("cert_detail", cert.slug)}">Get Full PDF + 2,860 Qs →</a>
+          <a class="btn btn-primary" href="${getCheckoutUrl("cert_detail", cert.slug)}">Get Full PDF + 3,700 Qs →</a>
         </div>
       `;
     })
@@ -477,7 +493,8 @@ async function startSession(slug, tier, examNum, mode) {
   STATE.checked = {};
   STATE.flagged = {};
   STATE.elapsedSeconds = 0;
-  STATE.secondsLeft = examNum ? cert.duration_min * 60 : Math.round((cert.duration_min / 65) * qs.length * 60);
+  const qPerMockSession = Math.max(15, Math.round((cert.total_questions || 260) / (cert.exams || 4)));
+  STATE.secondsLeft = examNum ? cert.duration_min * 60 : Math.round((cert.duration_min / qPerMockSession) * qs.length * 60);
 
   clearInterval(STATE.timerHandle);
   STATE.timerHandle = setInterval(() => {
@@ -684,17 +701,20 @@ function finishExam() {
     "azure-ai-901",
     "gcp-genai-leader",
     "aws-mla-c01",
+    "claude-ccar-f",
+    "comptia-secai-cy0-001",
   ].includes(STATE.activeCert.slug);
 
+  const qPerMockResults = Math.round((STATE.activeCert.total_questions || 260) / (STATE.activeCert.exams || 4));
   const upsellCheckoutUrl = getCheckoutUrl("results_upsell", STATE.activeCert.slug);
   const upsellBanner = !STATE.isPro
     ? `<div class="cro-paywall">
-         <span class="badge badge-brand">PRO ALL-ACCESS VAULT · $549 VALUE → $19.99 (96% OFF)</span>
+         <span class="badge badge-brand">PRO ALL-ACCESS VAULT · $699+ VALUE → $19.99 (97% OFF)</span>
          <span class="badge badge-warning" style="margin-left:0.35rem;">RETAKE PROTECTION: $${examFee} EXAM FEE VS $19.99 (${retakeSavingsPct}% CHEAPER THAN 1 RETAKE)</span>
          <h3>${passed ? tr("results_upsell_title_pass", { code: escapeHtml(STATE.activeCert.code) }) : tr("results_upsell_title_fail", { code: escapeHtml(STATE.activeCert.code), fee: examFee })}</h3>
          <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
            You just completed the 15-question Free Diagnostic (<strong>${pct}%</strong>). Instead of $49.99 per course or paying <strong>$${examFee} USD</strong> for an exam retake, unlock the remaining
-           <strong>${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios</strong> plus all 10 other AWS, Azure &amp; Google Cloud exams (<strong>2,860 scenarios · 44 timed mocks + Master Cheat Sheets PDF</strong>) for one single $19.99 payment.
+           <strong>${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios</strong> plus all 13 other AWS, Azure, GCP, CompTIA &amp; Anthropic exams (<strong>3,700 scenarios · 56 timed mocks + Master Cheat Sheets PDF</strong>) for one single $19.99 payment.
          </p>
          ${weakest ? `<div class="cro-gap-alert">
            <strong>Biggest Exam Risk Detected:</strong> ${escapeHtml(weakest.dom)} (<strong>${weakest.dpct}%</strong> · ${weakest.ok}/${weakest.total} correct${scoreGap > 0 ? ` · <strong>−${scoreGap}% below ${STATE.activeCert.pass_pct}% pass bar</strong>` : ""}).
@@ -722,12 +742,12 @@ function finishExam() {
          </div>
          <div class="cro-teaser-grid">
            <div class="cro-teaser-locked">
-             <strong>🔒 4 Full 65-Question Mocks</strong>
+             <strong>🔒 4 Full ${qPerMockResults}-Question Mocks</strong>
              <span>Timed ${STATE.activeCert.duration_min}-min exam mode + instant study explanations for ${escapeHtml(STATE.activeCert.code)}.</span>
            </div>
            <div class="cro-teaser-locked">
-             <strong>🔒 All 11 Cloud &amp; AI Blueprints</strong>
-             <span>Azure AI-103 &amp; AI-901, GCP GenAI Leader, AWS AIP-C01 Pro, DVA-C03 (New Dec 2026), AIF-C01, MLA-C01, DEA-C01, DVA-C02, SAA-C03 &amp; CLF-C02.</span>
+             <strong>🔒 All 14 Cloud, AI &amp; Security Blueprints</strong>
+             <span>Azure AI-103 &amp; AI-901, GCP GenAI Leader, 8 AWS (AIP-C01 Pro, DVA-C03, SAA-C03, AIF-C01, MLA-C01, DEA-C01, DVA-C02, CLF-C02), CompTIA Security+ SY0-801, CompTIA SecAI+ &amp; Claude CCAR-F.</span>
            </div>
            <div class="cro-teaser-locked">
              <strong>🔒 Offline Bundle + Cheat Sheets PDF</strong>
@@ -747,9 +767,9 @@ function finishExam() {
              <tbody>
                <tr>
                  <td><strong>Question Bank</strong></td>
-                 <td>15 Qs / cert (165 total)</td>
-                 <td>260 Qs (1 cert only)</td>
-                 <td><strong>2,860 Qs (All 11 Certs · 44 Mocks)</strong></td>
+                 <td>15 Qs / cert (210 total)</td>
+                 <td>240–360 Qs (1 cert only)</td>
+                 <td><strong>3,700 Qs (All 14 Certs · 56 Mocks)</strong></td>
                </tr>
                <tr>
                  <td><strong>Offline &amp; Cheat Sheets</strong></td>
@@ -760,8 +780,8 @@ function finishExam() {
                <tr>
                  <td><strong>Price &amp; Access</strong></td>
                  <td>$0 (No login)</td>
-                 <td>$49.99 per cert ($549+ for 11)</td>
-                 <td><strong>$19.99 One-Time (96% Off)</strong></td>
+                 <td>$49.99 per cert ($699+ for 14)</td>
+                 <td><strong>$19.99 One-Time (97% Off)</strong></td>
                </tr>
              </tbody>
            </table>
@@ -1013,7 +1033,7 @@ function downloadScorecardPng({ cert, examLabel, pct, passed, correctCount, tota
   ctx.textAlign = "right";
   ctx.fillStyle = "#94a3b8";
   ctx.font = "14px Inter, Arial, sans-serif";
-  ctx.fillText("165 Free Scenarios · 2,860 Pro Vault Questions · AWS · Azure · GCP", W - 44, 498);
+  ctx.fillText("210 Free Scenarios · 3,700 Pro Vault Questions · AWS · Azure · GCP · CompTIA · Claude", W - 44, 498);
   ctx.textAlign = "left";
 
   const link = document.createElement("a");
@@ -1082,12 +1102,12 @@ function renderFlashcard() {
       <span class="badge badge-success">ACTIVE-RECALL COMPLETE · ${escapeHtml(cert.code)}</span>
       <h2 style="margin:0.5rem 0 0.35rem;">You Mastered All ${STATE.flashTotal} ${escapeHtml(cert.code)} Flashcards!</h2>
       <p style="margin:0 0 1rem; color:var(--muted); font-size:var(--fs-sm);">
-        Lock in your speed before exam day by running a full timed exam or unlocking all <strong>2,860 scenarios + Master Cheat Sheets PDF</strong> ($19.99 one-time).
+        Lock in your speed before exam day by running a full timed exam or unlocking all <strong>3,700 scenarios + Master Cheat Sheets PDF</strong> ($19.99 one-time).
       </p>
       <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
         <button class="btn btn-primary" type="button" id="btnFlashRestart">Practice Deck Again</button>
         <button class="btn" type="button" id="btnFlashTimed">Take Timed 15-Q Test</button>
-        ${!STATE.isPro ? `<a class="btn btn-primary" href="${getCheckoutUrl("flashcards_complete", cert.slug)}">Unlock All 2,860 Qs ($19.99) →</a>` : ""}
+        ${!STATE.isPro ? `<a class="btn btn-primary" href="${getCheckoutUrl("flashcards_complete", cert.slug)}">Unlock All 3,700 Qs ($19.99) →</a>` : ""}
         <a class="btn btn-ghost" href="${escapeHtml(kdp.url)}" target="_blank" rel="noopener">Amazon Book →</a>
         ${udemyUrl ? `<a class="btn btn-ghost" href="${escapeHtml(udemyUrl)}" target="_blank" rel="noopener">Udemy ($12.99 Launch Deal) →</a>` : ""}
       </div>
@@ -1196,7 +1216,7 @@ async function activateLicenseKey() {
       updatePlanUI();
       renderCatalog();
       msg.style.color = "var(--success)";
-      msg.textContent = "✓ AES-256 Pro Vault unlocked (All 2,860 questions & 44 full exams active!).";
+      msg.textContent = "✓ AES-256 Pro Vault unlocked (All 3,700 questions & 56 full exams active!).";
       setTimeout(() => $("modalPro").classList.add("hidden"), 900);
       return;
     }
@@ -1226,7 +1246,7 @@ async function activateLicenseKey() {
       updatePlanUI();
       renderCatalog();
       msg.style.color = "var(--success)";
-      msg.textContent = "✓ License verified! All 2,860 questions unlocked.";
+      msg.textContent = "✓ License verified! All 3,700 questions unlocked.";
       setTimeout(() => $("modalPro").classList.add("hidden"), 900);
     } else {
       msg.style.color = "var(--danger)";
@@ -1268,6 +1288,9 @@ const CERT_EXAM_FEES = {
   "aws-dva-c03": 150,
   "aws-saa-c03": 150,
   "aws-aip-c01": 300,
+  "comptia-sy0-801": 404,
+  "claude-ccar-f": 200,
+  "comptia-secai-cy0-001": 404,
 };
 
 function initReadinessCalculator(preselectSlug) {
@@ -1422,11 +1445,11 @@ function renderPromoBanner() {
   } else {
     el.innerHTML = `
       <div>
-        <span class="badge badge-brand">2026–2027 LIVE BLUEPRINTS · DVA-C03 · DEA-C01 · AZURE AI-103 · AWS AIP-C01 PRO</span>
-        <div style="font-weight:700; margin-top:0.25rem;">Practice 165 Free Questions Across 11 Updated Certifications + New DVA-C03 &amp; DEA-C01 Books on KU ($0)</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">Guides: <a href="exams/aws-dva-c03/">New DVA-C03</a> · <a href="exams/azure-ai-103/">Azure AI-103</a> · <a href="exams/aws-aip-c01/">AWS AIP-C01 Pro</a> · <a href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">DVA-C03 Kindle (KU $0)</a></div>
+        <span class="badge badge-brand">NEW DEC 2026 BLUEPRINTS · COMPTIA SY0-801 · CLAUDE CCAR-F · SECAI+ · AZURE AI-103 · DVA-C03</span>
+        <div style="font-weight:700; margin-top:0.25rem;">Practice 210 Free Questions Across 14 Certifications + New Azure AI-103 &amp; DVA-C03 Books on KU ($0)</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Guides: <a href="exams/comptia-sy0-801/">Security+ SY0-801</a> · <a href="exams/claude-ccar-f/">Claude CCAR-F</a> · <a href="exams/comptia-secai-cy0-001/">SecAI+ CY0-001</a> · <a href="exams/azure-ai-103/">Azure AI-103</a> · <a href="https://www.amazon.com/dp/B0HV81FR33" target="_blank" rel="noopener">AI-103 Kindle (KU $0)</a></div>
       </div>
-      <a class="btn btn-primary" href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs) →</a>
+      <a class="btn btn-primary" href="?exam=comptia-sy0-801&mode=study">Try SY0-801 Free (15 Qs) →</a>
     `;
   }
 }

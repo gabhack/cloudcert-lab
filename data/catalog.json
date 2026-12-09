@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27",
-  "total_questions": 2860,
+  "generated_at": "2026-12-09",
+  "total_questions": 3700,
   "certs": [
     {
       "priority": "01",
@@ -220,6 +220,68 @@
         "3": "Domain 3: AI Safety, Security & Governance (20%)",
         "4": "Domain 4: Operational Efficiency & Optimization (12%)",
         "5": "Domain 5: Testing, Validation & Troubleshooting (11%)"
+      }
+    },
+    {
+      "priority": "12",
+      "slug": "comptia-sy0-801",
+      "vendor": "CompTIA",
+      "code": "SY0-801",
+      "title": "CompTIA Security+ (SY0-801) Practice Exams 2026–2027",
+      "subtitle": "4 Full-Length 90-Question Mock Tests (360 Scenarios + PBQ Cases) · Zero Trust, Threats, Security Architecture & SOC Ops",
+      "badge_color": "#C8102E",
+      "duration_min": 90,
+      "pass_pct": 83,
+      "total_questions": 360,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: General Security Concepts (16%)",
+        "2": "Domain 2: Threats, Vulnerabilities, and Attacks (24%)",
+        "3": "Domain 3: Security Architecture (19%)",
+        "4": "Domain 4: Security Operations (27%)",
+        "5": "Domain 5: Security Program Management and Oversight (14%)"
+      }
+    },
+    {
+      "priority": "13",
+      "slug": "claude-ccar-f",
+      "vendor": "Anthropic",
+      "code": "CCAR-F",
+      "title": "Claude Certified Architect – Foundations (CCAR-F) Practice Exams",
+      "subtitle": "4 Full-Length 60-Question Mock Tests (240 Scenarios) · Agentic Loops, Claude Code, Prompting, MCP Tools & Context Reliability",
+      "badge_color": "#D97757",
+      "duration_min": 90,
+      "pass_pct": 72,
+      "total_questions": 240,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Agentic Architecture & Orchestration (27%)",
+        "2": "Domain 2: Claude Code Configuration & Workflows (20%)",
+        "3": "Domain 3: Prompt Engineering & Structured Output (20%)",
+        "4": "Domain 4: Tool Design & MCP Integration (18%)",
+        "5": "Domain 5: Context Management & Reliability (15%)"
+      }
+    },
+    {
+      "priority": "14",
+      "slug": "comptia-secai-cy0-001",
+      "vendor": "CompTIA",
+      "code": "SecAI+ CY0-001",
+      "title": "CompTIA SecAI+ (CY0-001) AI Cybersecurity Practice Exams",
+      "subtitle": "4 Full-Length 60-Question Mock Tests (240 Scenarios + PBQ Cases) · Securing AI Systems, Prompt Injection, AI-Assisted SOC & GRC",
+      "badge_color": "#0F766E",
+      "duration_min": 90,
+      "pass_pct": 75,
+      "total_questions": 240,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Basic AI Concepts Related to Cybersecurity (17%)",
+        "2": "Domain 2: Securing AI Systems (40%)",
+        "3": "Domain 3: AI-Assisted Security (24%)",
+        "4": "Domain 4: AI Governance, Risk, and Compliance (19%)"
       }
     }
   ]
