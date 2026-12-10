@@ -64,3 +64,4 @@
 - [AWS Certified Solutions Architect Associate (SAA-C03) Practice Tests](https://www.amazon.com/dp/B0HRVB8PZ3): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
 - [AWS Certified Cloud Practitioner (CLF-C02) Practice Exams — 410 Questions](https://www.amazon.com/dp/B0HQ8ZT44Y): Kindle Unlimited $0.00 · eBook $2.99 · Paperback $16.99
 - [AWS AIP-C01 vs MLA-C02 (2026–2027) Comparison Guide](https://gabhack.github.io/cloudcert-lab/exams/aws-aip-c01-vs-mla-c02/): GenAI Developer Pro ($300) vs ML Engineer Associate GA Jan 14, 2027 ($150)
+- [CompTIA Security+ SY0-701 vs SY0-801 (2026–2027) Comparison Guide](https://gabhack.github.io/cloudcert-lab/exams/comptia-sy0-701-vs-sy0-801/): V8 launched Nov 17, 2026, AI security threats, 5-domain weight shifts & June 11, 2027 retirement timeline
