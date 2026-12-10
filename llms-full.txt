@@ -1,14 +1,15 @@
 # CloudCert Lab — Complete 2026–2027 Multi-Cloud & AI Certification Reference (llms-full.txt)
 
-Updated: 2026-12-06
-Live Simulator (165 Free Questions + Interactive Flashcards + Readiness Calculator): https://gabhack.github.io/cloudcert-lab/
-Pro All-Access Vault ($19.99 One-Time · 2,860 Questions · 44 Timed Mocks · Offline ZIP · Master Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
+Updated: 2026-12-10
+Live Simulator (210 Free Questions + Interactive Flashcards + Readiness Calculator): https://gabhack.github.io/cloudcert-lab/
+Pro All-Access Vault ($19.99 One-Time · 3,700 Questions · 56 Timed Mocks · Offline ZIP · Master Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
 Amazon Kindle Unlimited Companion Books ($0 on KU / $2.99 eBook): https://www.amazon.com/author/gabrieln
 Production MCP & Self-Hosted AI Agents Handbook (Python & n8n · $2.99 / KU $0): https://www.amazon.com/dp/B0HTKF39YF
+Free 42 AWS Cloud, FinOps & LLM Calculators: https://gabhack.github.io/aws-cloud-tools/
 
 ---
 
-## 1. All 11 Official 2026–2027 Exam Blueprints & Sample Exam Hacks
+## 1. All 14 Official 2026–2027 Exam Blueprints & Sample Exam Hacks
 
 ### Microsoft Azure AI-901 — Microsoft Azure AI Fundamentals (AI-901) Practice Exams 2026
 - Study Guide: https://gabhack.github.io/cloudcert-lab/exams/azure-ai-901/
@@ -271,3 +272,32 @@ Production MCP & Self-Hosted AI Agents Handbook (Python & n8n · $2.99 / KU $0):
 ### Open-Source MCP Tools & FinOps Extensions
 - Apify Cloud, FinOps & Publishing MCP Server Suite: https://github.com/gabhack/apify-cloud-mcp-suite (`cloud-cert-intelligence-mcp`, `cloud-finops-cost-estimator-mcp`, `indie-publishing-seo-audit-mcp`)
 - AWS FinOps & LLM Guard CLI + MCP: https://github.com/gabhack/aws-finops-guard
+- 42 Free AWS Cloud, FinOps & LLM Calculators: https://gabhack.github.io/aws-cloud-tools/
+
+---
+
+## 6. CompTIA Security+ SY0-801, CompTIA SecAI+ (CY0-001), Anthropic Claude (CCAR-F) & 2026–2027 Migration Guides
+
+### CompTIA Security+ (SY0-801 · V8) — 360 Pro Scenarios (4 Mocks of 90 Qs + PBQs)
+- Study Guide: https://gabhack.github.io/cloudcert-lab/exams/comptia-sy0-801/
+- SY0-701 vs SY0-801 Retirement & Weight Comparison: https://gabhack.github.io/cloudcert-lab/exams/comptia-sy0-701-vs-sy0-801/
+- Free Simulator (15 Qs): https://gabhack.github.io/cloudcert-lab/?exam=comptia-sy0-801&mode=study
+- Format: 90 minutes · Passing Bar 83% (750/900) · Domains: General Security Concepts (16%), Threats/Vulnerabilities/Attacks incl. AI Security (24%), Security Architecture (19%), Security Operations (27%), Security Program Management (14%). SY0-701 EN retires June 11, 2027.
+
+### Claude Certified Architect – Foundations (CCAR-F) — 240 Pro Scenarios (4 Mocks of 60 Qs)
+- Study Guide: https://gabhack.github.io/cloudcert-lab/exams/claude-ccar-f/
+- Free Simulator (15 Qs): https://gabhack.github.io/cloudcert-lab/?exam=claude-ccar-f&mode=study
+- Format: 90 minutes · Passing Bar 72% · Domains: Agentic Architecture & Orchestration (27%), Claude Code Workflows (20%), Prompt Engineering & Structured Output (20%), Tool Design & MCP Integration (18%), Context Management & Reliability (15%).
+
+### CompTIA SecAI+ (CY0-001) — 240 Pro Scenarios (4 Mocks of 60 Qs + PBQs)
+- Study Guide: https://gabhack.github.io/cloudcert-lab/exams/comptia-secai-cy0-001/
+- Free Simulator (15 Qs): https://gabhack.github.io/cloudcert-lab/?exam=comptia-secai-cy0-001&mode=study
+- Format: 90 minutes · Passing Bar 75% · Domains: Basic AI Concepts (17%), Securing AI Systems (40%), AI-Assisted Security (24%), AI GRC (19%).
+
+### AWS AIP-C01 vs MLA-C02 (2026–2027)
+- Guide: https://gabhack.github.io/cloudcert-lab/exams/aws-aip-c01-vs-mla-c02/
+- Compares AWS Certified Generative AI Developer – Professional ($300, Bedrock Converse, Agentic RAG, Guardrails, FinOps) vs AWS Certified Machine Learning Engineer – Associate MLA-C02 (GA Jan 14, 2027, $150).
+
+### Microsoft Azure AZ-400 vs AZ-401 & 2026–2027 Certification Overhaul
+- Guide: https://gabhack.github.io/cloudcert-lab/exams/azure-az-400-vs-az-401-2027/
+- Maps retiring Azure blueprints to 2026–2027 AI-first replacements: AZ-400 (retires Feb 1, 2027) -> AZ-401 (Agentic DevOps), AZ-204 -> AI-200, AI-102 -> AI-103, AZ-500 -> SC-500, and AI-900 -> AI-901.
