@@ -1447,7 +1447,7 @@ function renderPromoBanner() {
       <div>
         <span class="badge badge-brand">NEW DEC 2026 BLUEPRINTS · COMPTIA SY0-801 · CLAUDE CCAR-F · SECAI+ · AZURE AI-103 &amp; AZ-401</span>
         <div style="font-weight:700; margin-top:0.25rem;">210 Free Diagnostic Questions Across 14 Blueprints + 2026–2027 Migration Guides (SY0-701→801 &amp; Azure AZ-400→401)</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">New Guides: <a href="exams/comptia-sy0-701-vs-sy0-801/">SY0-701 vs SY0-801</a> · <a href="exams/azure-az-400-vs-az-401-2027/">Azure AZ-400 vs AZ-401</a> · <a href="exams/aws-aip-c01-vs-mla-c02/">AIP-C01 vs MLA-C02</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=pro_vault_2026" rel="noopener">Pro Vault 3,700 Qs ($19.99)</a></div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">New Guides: <a href="exams/comptia-cysa-cs0-003-vs-cs0-004/">CySA+ CS0-003 (Dec 22) vs CS0-004</a> · <a href="exams/comptia-sy0-701-vs-sy0-801/">SY0-701 vs SY0-801</a> · <a href="exams/azure-az-400-vs-az-401-2027/">Azure AZ-400 vs AZ-401</a> · <a href="exams/aws-aip-c01-vs-mla-c02/">AIP-C01 vs MLA-C02</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=pro_vault_2026" rel="noopener">Pro Vault 3,700 Qs ($19.99)</a></div>
       </div>
       <a class="btn btn-primary" href="?exam=comptia-sy0-801&mode=study">Try SY0-801 Free (15 Qs) →</a>
     `;
