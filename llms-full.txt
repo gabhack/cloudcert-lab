@@ -199,7 +199,7 @@ Free 42 AWS Cloud, FinOps & LLM Calculators: https://gabhack.github.io/aws-cloud
 - Summary: Microsoft transitions Azure AI Fundamentals from legacy AI-900 toward the modern AI-901 blueprint built around Microsoft Foundry, Agentic AI orchestration, serverless partner models, RAG grounding, and Responsible AI governance. Compare both exams and launch 15 free AI-901 scenario questions.
   - **Drill Microsoft Foundry Hubs vs Projects:** AI-901 scenarios heavily test when to isolate teams via Foundry Projects inside a shared Hub with Entra ID Managed Identities instead of sharing raw API keys.
   - **Master RAG vs Fine-Tuning Trade-offs:** Default to Retrieval-Augmented Generation (Azure AI Search + Grounding) when fresh private data or citation accuracy is required; reserve fine-tuning for consistent tone or format.
-  - **Test Yourself Across 260 Scenarios Before Paying $99:** Start with our 15 free interactive AI-901 questions, read the companion Kindle edition (free on Kindle Unlimited), or unlock all 2,860 multi-cloud scenarios for $19.99.
+  - **Test Yourself Across 260 Scenarios Before Paying $99:** Start with our 15 free interactive AI-901 questions, read the companion Kindle edition (free on Kindle Unlimited), or unlock all 3,700 multi-cloud scenarios for $19.99.
 
 ### AWS CLF-C02 vs AIF-C01 vs SAA-C03 (2026–2027): Which AWS Certification First?
 - URL: https://gabhack.github.io/cloudcert-lab/exams/aws-clf-c02-vs-aif-c01-vs-saa-c03/
@@ -301,4 +301,5 @@ Free 42 AWS Cloud, FinOps & LLM Calculators: https://gabhack.github.io/aws-cloud
 ### Microsoft Azure AZ-400 vs AZ-401 & 2026–2027 Certification Overhaul
 - Guide: https://gabhack.github.io/cloudcert-lab/exams/azure-az-400-vs-az-401-2027/
 - Guide: https://gabhack.github.io/cloudcert-lab/exams/comptia-cysa-cs0-003-vs-cs0-004/
-- Maps retiring Azure blueprints to 2026–2027 AI-first replacements: AZ-400 (retires Feb 1, 2027) -> AZ-401 (Agentic DevOps), AZ-204 -> AI-200, AI-102 -> AI-103, AZ-500 -> SC-500, and AI-900 -> AI-901.
+- Guide: https://gabhack.github.io/cloudcert-lab/exams/comptia-ai-security-roadmap-2026-2027/
+- Maps retiring Azure blueprints to 2026–2027 AI-first replacements: AZ-400 (retires Feb 1, 2027) -> AZ-401 (Agentic DevOps), AZ-204 -> AI-200, AI-102 -> AI-103, AZ-500 -> SC-500, and AI-900 -> AI-901; plus CompTIA's 2026–2027 roadmap (SY0-801, CySA+ CS0-004, SecAI+ CY0-001, DataAI DY0-001 & AgentOps+ AG0-001).

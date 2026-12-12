@@ -1401,8 +1401,8 @@ function renderPromoBanner() {
     el.innerHTML = `
       <div>
         <span class="badge badge-brand">LAUNCH COUNTDOWN · ${daysToDva} DAY${daysToDva === 1 ? "" : "S"} TO AWS DVA-C03 (DEC 1, 2026)</span>
-        <div style="font-weight:700; margin-top:0.25rem;">First-Mover AWS DVA-C03 Simulator (Amazon Q Developer &amp; Bedrock Guardrails) + Free 33-Hack Cheat Sheet</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">Compare <a href="exams/aws-dva-c02-vs-dva-c03/">DVA-C02 vs DVA-C03</a> · <a href="exams/aws-associate-certifications-comparison-2026/">4 AWS Associate Certs</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
+        <div style="font-weight:700; margin-top:0.25rem;">First-Mover AWS DVA-C03 Simulator (Amazon Q Developer &amp; Bedrock Guardrails) + Free 42-Hack Cheat Sheet</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Compare <a href="exams/aws-dva-c02-vs-dva-c03/">DVA-C02 vs DVA-C03</a> · <a href="exams/aws-associate-certifications-comparison-2026/">4 AWS Associate Certs</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 42-Hack Cheat Sheet</a></div>
       </div>
       <a class="btn btn-primary" href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs) →</a>
     `;
@@ -1411,7 +1411,7 @@ function renderPromoBanner() {
       <div>
         <span class="badge badge-brand">LIVE TODAY (DEC 1, 2026) · AWS DVA-C03 LAUNCH + MLA-C01 KINDLE $0</span>
         <div style="font-weight:700; margin-top:0.25rem;">AWS DVA-C03 Is Officially LIVE Today (Replacing DVA-C02) · MLA-C01 Kindle Book FREE Until Tonight ($0)</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="exams/aws-dva-c02-vs-dva-c03/">DVA-C02 vs DVA-C03 Migration</a> · <a href="https://www.amazon.com/dp/B0HS1GKQSQ" target="_blank" rel="noopener">Free MLA-C01 Kindle ($0 Today)</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="exams/aws-dva-c02-vs-dva-c03/">DVA-C02 vs DVA-C03 Migration</a> · <a href="https://www.amazon.com/dp/B0HS1GKQSQ" target="_blank" rel="noopener">Free MLA-C01 Kindle ($0 Today)</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 42-Hack Cheat Sheet</a></div>
       </div>
       <a class="btn btn-primary" href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs) →</a>
     `;
@@ -1420,7 +1420,7 @@ function renderPromoBanner() {
       <div>
         <span class="badge badge-brand">FINAL HOURS TODAY (ENDS DEC 3) · $0.00 KINDLE + NEW DVA-C03 LIVE</span>
         <div style="font-weight:700; margin-top:0.25rem;">Google Cloud GenAI Leader Kindle eBook is FREE ($0) Until Tonight + New AWS DVA-C03 Book &amp; Simulator Live</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">New DVA-C03 Book (KU $0)</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">New DVA-C03 Book (KU $0)</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 42-Hack Cheat Sheet</a></div>
       </div>
       <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HSL1MYYM" target="_blank" rel="noopener">Get Free GCP Kindle ($0 Today) →</a>
     `;
@@ -1429,7 +1429,7 @@ function renderPromoBanner() {
       <div>
         <span class="badge badge-brand">48H FREE KINDLE PROMO (DEC 6–7) · $0.00 · NEW AWS DVA-C03</span>
         <div style="font-weight:700; margin-top:0.25rem;">AWS Developer Associate (DVA-C03) Practice Tests Kindle eBook is FREE ($0) Dec 6–7 (260 Scenarios + 150 Q&amp;As)</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="exams/aws-dva-c03/">DVA-C03 Blueprint Guide</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="exams/aws-dva-c03/">DVA-C03 Blueprint Guide</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 42-Hack Cheat Sheet</a></div>
       </div>
       <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">Get Free DVA-C03 Kindle ($0) →</a>
     `;
@@ -1438,7 +1438,7 @@ function renderPromoBanner() {
       <div>
         <span class="badge badge-brand">48H FREE KINDLE PROMO (DEC 8–9) · $0.00 · AWS DEA-C01</span>
         <div style="font-weight:700; margin-top:0.25rem;">AWS Data Engineer Associate (DEA-C01) Practice Tests Kindle eBook is FREE ($0) Dec 8–9 (260 Scenarios + Lakehouse Guide)</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dea-c01&mode=study">Try DEA-C01 Free (15 Qs)</a> · <a href="exams/aws-dea-c01/">DEA-C01 Blueprint Guide</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 33-Hack Cheat Sheet</a></div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dea-c01&mode=study">Try DEA-C01 Free (15 Qs)</a> · <a href="exams/aws-dea-c01/">DEA-C01 Blueprint Guide</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 42-Hack Cheat Sheet</a></div>
       </div>
       <a class="btn btn-primary" href="https://www.amazon.com/dp/B0GX51KRYL" target="_blank" rel="noopener">Get Free DEA-C01 Kindle ($0) →</a>
     `;
@@ -1446,8 +1446,8 @@ function renderPromoBanner() {
     el.innerHTML = `
       <div>
         <span class="badge badge-brand">NEW DEC 2026 BLUEPRINTS · COMPTIA SY0-801 · CLAUDE CCAR-F · SECAI+ · AZURE AI-103 &amp; AZ-401</span>
-        <div style="font-weight:700; margin-top:0.25rem;">210 Free Diagnostic Questions Across 14 Blueprints + 2026–2027 Migration Guides (SY0-701→801 &amp; Azure AZ-400→401)</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">New Guides: <a href="exams/comptia-cysa-cs0-003-vs-cs0-004/">CySA+ CS0-003 (Dec 22) vs CS0-004</a> · <a href="exams/comptia-sy0-701-vs-sy0-801/">SY0-701 vs SY0-801</a> · <a href="exams/azure-az-400-vs-az-401-2027/">Azure AZ-400 vs AZ-401</a> · <a href="exams/aws-aip-c01-vs-mla-c02/">AIP-C01 vs MLA-C02</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=pro_vault_2026" rel="noopener">Pro Vault 3,700 Qs ($19.99)</a></div>
+        <div style="font-weight:700; margin-top:0.25rem;">210 Free Diagnostic Questions Across 14 Blueprints + 2026–2027 Migration Guides (SY0-701→801, CySA+ &amp; AZ-401)</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Guides: <a href="exams/comptia-ai-security-roadmap-2026-2027/">CompTIA AI &amp; Security Roadmap</a> · <a href="exams/comptia-cysa-cs0-003-vs-cs0-004/">CySA+ CS0-003 (Dec 22) vs CS0-004</a> · <a href="exams/azure-az-400-vs-az-401-2027/">Azure AZ-400 vs AZ-401</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=pro_vault_2026" rel="noopener">Pro Vault 3,700 Qs ($19.99)</a></div>
       </div>
       <a class="btn btn-primary" href="?exam=comptia-sy0-801&mode=study">Try SY0-801 Free (15 Qs) →</a>
     `;

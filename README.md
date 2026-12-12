@@ -41,6 +41,11 @@ Interactive, zero-login **Multi-Cloud, Cybersecurity & AI Certification Practice
 - **TuringTec Agent Studio (4 Live B2B AI Agent Sandboxes + 15 n8n Workflows + MCP Servers):** [TuringTec Agent Studio](https://gabhack.github.io/turingtec-agent-studio/) · [aws-finops-guard Open-Core CLI + MCP](https://github.com/gabhack/aws-finops-guard) · [Apify Cloud & FinOps MCP Suite](https://github.com/gabhack/apify-cloud-mcp-suite)
 
 ### 2026–2027 Comparison & Migration Guides
+- [CompTIA AI & Security Roadmap 2026–2027 (SY0-801, CySA+ CS0-004, SecAI+, DataAI & AgentOps+)](https://gabhack.github.io/cloudcert-lab/exams/comptia-ai-security-roadmap-2026-2027/)
+- [CompTIA CySA+ CS0-003 (Retires Dec 22, 2026) vs CS0-004](https://gabhack.github.io/cloudcert-lab/exams/comptia-cysa-cs0-003-vs-cs0-004/)
+- [CompTIA Security+ SY0-701 vs SY0-801 (V8 Live + Jun 11, 2027 Retirement)](https://gabhack.github.io/cloudcert-lab/exams/comptia-sy0-701-vs-sy0-801/)
+- [Microsoft Azure AZ-400 vs AZ-401 & 2026–2027 Overhaul (AI-200, AI-103, SC-500)](https://gabhack.github.io/cloudcert-lab/exams/azure-az-400-vs-az-401-2027/)
+- [AWS AIP-C01 vs MLA-C02 (GenAI Developer Pro vs ML Engineer Associate)](https://gabhack.github.io/cloudcert-lab/exams/aws-aip-c01-vs-mla-c02/)
 - [AWS ANS-C01 Retirement (Dec 31, 2026): No Replacement Exam — Next Cert Path](https://gabhack.github.io/cloudcert-lab/exams/aws-ans-c01-retirement-2026/)
 - [AWS SAP-C02 vs SAP-C03 (Nov 17, 2026 5-Domain Blueprint & Migration Guide)](https://gabhack.github.io/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/)
 - [2026–2027 Cloud & AI Certification Study Plan Generator & 3-Click Path Finder](https://gabhack.github.io/cloudcert-lab/exams/cloud-cert-study-plan-generator-2026/)
@@ -50,7 +55,7 @@ Interactive, zero-login **Multi-Cloud, Cybersecurity & AI Certification Practice
 - [Cloud & AI Certification Exam Traps Glossary (12 Core Distinctions)](https://gabhack.github.io/cloudcert-lab/exams/cloud-ai-exam-glossary-2026/)
 - [AWS CLF-C02 vs AIF-C01 vs SAA-C03 (Which AWS Certification First?)](https://gabhack.github.io/cloudcert-lab/exams/aws-clf-c02-vs-aif-c01-vs-saa-c03/)
 - [Azure AI-900 vs AI-901 (2026 Retirement & Microsoft Foundry Guide)](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-900-vs-ai-901/)
-- [Free 33-Hack Multi-Cloud & AI Exam Cheat Sheet (All 11 Certs)](https://gabhack.github.io/cloudcert-lab/exams/free-cloud-ai-exam-cheat-sheet-2026/)
+- [Free 42-Hack Multi-Cloud & AI Exam Cheat Sheet (All 14 Certs)](https://gabhack.github.io/cloudcert-lab/exams/free-cloud-ai-exam-cheat-sheet-2026/)
 - [AWS Associate Certs: SAA-C03 vs DVA-C03 vs DEA-C01 vs MLA-C01](https://gabhack.github.io/cloudcert-lab/exams/aws-associate-certifications-comparison-2026/)
 - [AWS GenAI Developer Pro (AIP-C01) Exam Blueprint & Prep Guide ($300 Exam)](https://gabhack.github.io/cloudcert-lab/exams/aws-aip-c01-guide/)
 - [AWS DVA-C02 vs DVA-C03 (Dec 1, 2026 Migration & GenAI Blueprint Guide)](https://gabhack.github.io/cloudcert-lab/exams/aws-dva-c02-vs-dva-c03/)
