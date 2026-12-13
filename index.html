@@ -176,9 +176,15 @@
       var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
       if(!a) return;
       var h = a.getAttribute('href') || '';
-      if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+      if(h.includes('gumroad.com/subscribe') || h.includes('gumroad.com/follow')) gtag('event', 'click_email_subscribe', {link_url: h});
+      else if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+      else if(h.includes('mailto:gabriel@turingagentes.com')) gtag('event', 'click_b2b_team_license', {link_url: h});
       else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
       else if(h.includes('udemy.com')) gtag('event', 'click_udemy_course', {link_url: h});
+    });
+    document.addEventListener('submit', function(e){
+      var f = e.target;
+      if(f && f.dataset && f.dataset.gaSubscribe) gtag('event', 'click_email_subscribe', {link_url: f.action || 'gumroad_subscribe_form'});
     });
   </script>
 </head>
@@ -399,6 +405,47 @@
             </div>
           </div>
           <div id="calcOutput" class="calc-output"></div>
+        </div>
+      </section>
+
+      <!-- FREE EMAIL ALERTS + B2B TEAM & ENTERPRISE LICENSE (5-10 SEATS) -->
+      <section id="growthCalloutSection" class="growth-callout-section" aria-label="Free 2026–2027 Exam Alerts and Team Licensing">
+        <div class="growth-callout-grid">
+          <div class="growth-card growth-card--email">
+            <div>
+              <span class="badge badge-brand">FREE EXAM ALERTS · 2026–2027 BLUEPRINTS</span>
+              <h3>Get Free 2026–2027 Exam Alerts &amp; New Blueprint Drops</h3>
+              <p>
+                Get notified first when AWS, Azure, GCP, CompTIA, or Anthropic retire exams (e.g., DVA-C02, ANS-C01, SY0-701) or when we ship new free diagnostic mocks and Exam Hacks cheat sheets. Zero spam, unsubscribe anytime.
+              </p>
+            </div>
+            <div>
+              <form class="growth-email-form" action="https://gabbler407.gumroad.com/subscribe" method="get" target="_blank" rel="noopener" data-ga-subscribe="1">
+                <input type="hidden" name="utm_source" value="cloudcert_lab" />
+                <input type="hidden" name="utm_medium" value="home_email_capture" />
+                <input type="hidden" name="utm_campaign" value="exam_alerts_2026_2027" />
+                <input class="search-input" type="email" name="email" placeholder="engineer@company.com" aria-label="Email address for free 2026-2027 exam alerts" />
+                <button class="btn btn-primary" type="submit">Get Free Exam Alerts →</button>
+              </form>
+              <div style="margin-top:0.45rem; font-size:0.74rem; color:var(--muted);">
+                Prefer 1-click subscribe? <a href="https://gabbler407.gumroad.com/subscribe?utm_source=cloudcert_lab&amp;utm_medium=home_email_link&amp;utm_campaign=exam_alerts_2026_2027" target="_blank" rel="noopener">Join free via Gumroad →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="growth-card growth-card--team">
+            <div>
+              <span class="badge badge-info">TEAM &amp; ENTERPRISE LICENSE · 5–10 SEATS</span>
+              <h3>Certifying Your Cloud, Security or AI Engineering Team?</h3>
+              <p>
+                Equip <strong>5–10+ engineers</strong> with lifetime access to all 16 blueprints (4,220 scenarios), Offline HTML ZIPs for restricted corporate laptops, and simple one-time invoice billing — zero per-seat SaaS subscriptions.
+              </p>
+            </div>
+            <div class="growth-actions">
+              <a class="btn btn-primary" href="mailto:gabriel@turingagentes.com?subject=CloudCert%20Lab%20Team%20License%20(5-10%20Seats)&amp;body=Hi%20Gabriel%2C%0A%0AWe%20are%20interested%20in%20a%20CloudCert%20Lab%20Team%20License%20(5-10%20seats)%20for%20our%20engineering%20team.%0A%0ATarget%20certifications%3A%20%0ANumber%20of%20seats%3A%20">Request Team License →</a>
+              <a class="btn" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=team_callout&amp;utm_campaign=b2b_team_5_10_seats" target="_blank" rel="noopener">Pro Vault on Gumroad</a>
+            </div>
+          </div>
         </div>
       </section>
 

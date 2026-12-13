@@ -1379,6 +1379,71 @@ body.has-sticky-cro {
   margin-top: 1.1rem;
 }
 
+/* Growth Callout: Free Email Alerts + B2B Team License (5-10 Seats) */
+.growth-callout-section {
+  margin-top: 1.65rem;
+}
+
+.growth-callout-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.growth-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--card-pad);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.growth-card--email {
+  border-color: var(--brand);
+  background: linear-gradient(180deg, var(--brand-soft) 0%, var(--surface) 42%);
+}
+
+.growth-card--team {
+  border-color: var(--border-strong);
+  background: var(--surface-2);
+}
+
+.growth-card h3 {
+  margin: 0.45rem 0 0.3rem;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+
+.growth-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+
+.growth-email-form {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.growth-email-form .search-input {
+  flex: 1;
+  min-width: 190px;
+}
+
+.growth-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
 @media print {
   .topbar,
   .sticky-cro-bar,
