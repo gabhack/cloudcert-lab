@@ -1,15 +1,15 @@
 # CloudCert Lab — Complete 2026–2027 Multi-Cloud & AI Certification Reference (llms-full.txt)
 
 Updated: 2026-12-11
-Live Simulator (210 Free Questions + Interactive Flashcards + Readiness Calculator): https://gabhack.github.io/cloudcert-lab/
-Pro All-Access Vault ($19.99 One-Time · 3,700 Questions · 56 Timed Mocks · Offline ZIP · Master Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
+Live Simulator (240 Free Questions + Interactive Flashcards + Readiness Calculator): https://gabhack.github.io/cloudcert-lab/
+Pro All-Access Vault ($19.99 One-Time · 4,220 Questions · 64 Timed Mocks · Offline ZIP · Master Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
 Amazon Kindle Unlimited Companion Books ($0 on KU / $2.99 eBook): https://www.amazon.com/author/gabrieln
 Production MCP & Self-Hosted AI Agents Handbook (Python & n8n · $2.99 / KU $0): https://www.amazon.com/dp/B0HTKF39YF
 Free 42 AWS Cloud, FinOps & LLM Calculators: https://gabhack.github.io/aws-cloud-tools/
 
 ---
 
-## 1. All 14 Official 2026–2027 Exam Blueprints & Sample Exam Hacks
+## 1. All 16 Official 2026–2027 Exam Blueprints & Sample Exam Hacks
 
 ### Microsoft Azure AI-901 — Microsoft Azure AI Fundamentals (AI-901) Practice Exams 2026
 - Study Guide: https://gabhack.github.io/cloudcert-lab/exams/azure-ai-901/
@@ -199,7 +199,7 @@ Free 42 AWS Cloud, FinOps & LLM Calculators: https://gabhack.github.io/aws-cloud
 - Summary: Microsoft transitions Azure AI Fundamentals from legacy AI-900 toward the modern AI-901 blueprint built around Microsoft Foundry, Agentic AI orchestration, serverless partner models, RAG grounding, and Responsible AI governance. Compare both exams and launch 15 free AI-901 scenario questions.
   - **Drill Microsoft Foundry Hubs vs Projects:** AI-901 scenarios heavily test when to isolate teams via Foundry Projects inside a shared Hub with Entra ID Managed Identities instead of sharing raw API keys.
   - **Master RAG vs Fine-Tuning Trade-offs:** Default to Retrieval-Augmented Generation (Azure AI Search + Grounding) when fresh private data or citation accuracy is required; reserve fine-tuning for consistent tone or format.
-  - **Test Yourself Across 260 Scenarios Before Paying $99:** Start with our 15 free interactive AI-901 questions, read the companion Kindle edition (free on Kindle Unlimited), or unlock all 3,700 multi-cloud scenarios for $19.99.
+  - **Test Yourself Across 260 Scenarios Before Paying $99:** Start with our 15 free interactive AI-901 questions, read the companion Kindle edition (free on Kindle Unlimited), or unlock all 4,220 multi-cloud scenarios for $19.99.
 
 ### AWS CLF-C02 vs AIF-C01 vs SAA-C03 (2026–2027): Which AWS Certification First?
 - URL: https://gabhack.github.io/cloudcert-lab/exams/aws-clf-c02-vs-aif-c01-vs-saa-c03/
@@ -303,3 +303,14 @@ Free 42 AWS Cloud, FinOps & LLM Calculators: https://gabhack.github.io/aws-cloud
 - Guide: https://gabhack.github.io/cloudcert-lab/exams/comptia-cysa-cs0-003-vs-cs0-004/
 - Guide: https://gabhack.github.io/cloudcert-lab/exams/comptia-ai-security-roadmap-2026-2027/
 - Maps retiring Azure blueprints to 2026–2027 AI-first replacements: AZ-400 (retires Feb 1, 2027) -> AZ-401 (Agentic DevOps), AZ-204 -> AI-200, AI-102 -> AI-103, AZ-500 -> SC-500, and AI-900 -> AI-901; plus CompTIA's 2026–2027 roadmap (SY0-801, CySA+ CS0-004, SecAI+ CY0-001, DataAI DY0-001 & AgentOps+ AG0-001).
+
+### AWS Solutions Architect – Professional (SAP-C03 · Nov 17, 2026) — 260 Pro Scenarios (4 Mocks of 65 Qs)
+- Study Guide: https://gabhack.github.io/cloudcert-lab/exams/aws-sap-c03/
+- SAP-C02 vs SAP-C03 Comparison: https://gabhack.github.io/cloudcert-lab/exams/aws-sap-c02-vs-sap-c03/
+- Free Simulator (15 Qs): https://gabhack.github.io/cloudcert-lab/?exam=aws-sap-c03&mode=study
+- Format: 180 minutes · Passing Bar 75% (750/1000) · $300 USD · Domains: Architecture Design Built for the Cloud (25%), Security/Compliance/Governance (25%), Cost-Optimized Design (15%), Resilience/Migration/BC (15%), Performance & Operational Excellence (20%).
+
+### Microsoft Azure AI-300 (MLOps & GenAIOps) — 260 Pro Scenarios (4 Mocks of 65 Qs)
+- Study Guide: https://gabhack.github.io/cloudcert-lab/exams/azure-ai-300/
+- Free Simulator (15 Qs): https://gabhack.github.io/cloudcert-lab/?exam=azure-ai-300&mode=study
+- Format: 120 minutes · Passing Bar 70% (700/1000) · $165 USD · Domains: ML Model Lifecycle & Operations (25-30%), GenAIOps Infrastructure (20-25%), MLOps Infrastructure (15-20%), GenAI Quality Assurance & Observability (10-15%), Optimize Generative AI Systems (10-15%).

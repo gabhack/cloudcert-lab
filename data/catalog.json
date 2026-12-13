@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09",
-  "total_questions": 3700,
+  "generated_at": "2026-12-13",
+  "total_questions": 4220,
   "certs": [
     {
       "priority": "01",
@@ -282,6 +282,48 @@
         "2": "Domain 2: Securing AI Systems (40%)",
         "3": "Domain 3: AI-Assisted Security (24%)",
         "4": "Domain 4: AI Governance, Risk, and Compliance (19%)"
+      }
+    },
+    {
+      "priority": "15",
+      "slug": "aws-sap-c03",
+      "vendor": "AWS",
+      "code": "SAP-C03",
+      "title": "AWS Certified Solutions Architect – Professional (SAP-C03) Practice Exams",
+      "subtitle": "4 Full-Length 65-Question Mock Tests (260 Scenarios) · Multi-Account Control Tower, VPC Lattice, Bedrock RAG & Resilience",
+      "badge_color": "#B45309",
+      "duration_min": 180,
+      "pass_pct": 75,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Architecture Design and Implementation Built for the Cloud (25%)",
+        "2": "Domain 2: Security, Compliance, and Governance (25%)",
+        "3": "Domain 3: Cost-Optimized Architecture Design (15%)",
+        "4": "Domain 4: Resilience, Migration, and Business Continuity (15%)",
+        "5": "Domain 5: Performance Optimization and Operational Excellence (20%)"
+      }
+    },
+    {
+      "priority": "16",
+      "slug": "azure-ai-300",
+      "vendor": "Microsoft Azure",
+      "code": "AI-300",
+      "title": "Microsoft Azure AI-300 Practice Exams 2026: MLOps & GenAIOps",
+      "subtitle": "4 Full-Length 65-Question Mock Tests (260 Scenarios) · Azure ML Registries, Microsoft Foundry, Eval & AI Optimization",
+      "badge_color": "#0369A1",
+      "duration_min": 120,
+      "pass_pct": 70,
+      "total_questions": 260,
+      "free_questions": 15,
+      "exams": 4,
+      "domains": {
+        "1": "Domain 1: Implement ML Model Lifecycle and Operations (25-30%)",
+        "2": "Domain 2: Design and Implement GenAIOps Infrastructure (20-25%)",
+        "3": "Domain 3: Design and Implement MLOps Infrastructure (15-20%)",
+        "4": "Domain 4: Implement GenAI Quality Assurance and Observability (10-15%)",
+        "5": "Domain 5: Optimize Generative AI Systems (10-15%)"
       }
     }
   ]

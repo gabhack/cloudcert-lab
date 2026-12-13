@@ -88,6 +88,16 @@ const KDP_COMPANIONS = {
     url: "https://www.amazon.com/dp/B0HTKF39YF",
     badge: "AI Engineering & Security · FREE on Kindle Unlimited",
   },
+  "aws-sap-c03": {
+    title: "AWS Solutions Architect Pro (SAP-C03) & AWS Practice Exams Series",
+    url: "https://www.amazon.com/author/gabrieln",
+    badge: "NEW NOV 2026 PRO ($300) · AWS Series by Gabriel N.",
+  },
+  "azure-ai-300": {
+    title: "Microsoft Azure AI-103 & AI-300 MLOps/GenAIOps Series (Book 2–3)",
+    url: "https://www.amazon.com/dp/B0HV81FR33",
+    badge: "Azure AI Series · FREE on Kindle Unlimited ($2.99)",
+  },
   "gcp-genai-leader": {
     title: "Google Cloud Certified Generative AI Leader Practice Tests",
     url: "https://www.amazon.com/dp/B0HSL1MYYM",
@@ -418,7 +428,7 @@ function openCertDetail(slug) {
       <div>
         <span class="badge badge-info">${escapeHtml(getKdpCompanion(cert.slug).badge)}</span>
         <div style="font-weight:700; margin-top:0.3rem;">Study Offline or on Udemy: ${escapeHtml(getKdpCompanion(cert.slug).title)}</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">Get all 14 exams (3,700 Qs) for <strong>$19.99</strong> on Gumroad vs <strong>$49.99/course</strong> on Udemy, or read free with Kindle Unlimited.</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Get all 16 exams (4,220 Qs) for <strong>$19.99</strong> on Gumroad vs <strong>$49.99/course</strong> on Udemy, or read free with Kindle Unlimited.</div>
       </div>
       <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
         <a class="btn" href="${escapeHtml(getKdpCompanion(cert.slug).url)}" target="_blank" rel="noopener">Amazon Book →</a>
@@ -439,7 +449,7 @@ function openCertDetail(slug) {
       box.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
           <span class="badge badge-info">FREE CHEAT SHEET SAMPLE (3 OF 25 ${escapeHtml(cert.code)} EXAM HACKS)</span>
-          <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/" style="font-size:var(--fs-sm); font-weight:600; color:var(--brand);">See All 33 Free Hacks →</a>
+          <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/" style="font-size:var(--fs-sm); font-weight:600; color:var(--brand);">See All 38 Free Hacks →</a>
         </div>
         ${hacks
           .map(
@@ -449,7 +459,7 @@ function openCertDetail(slug) {
           .join("")}
         <div style="margin-top:0.75rem; font-size:var(--fs-sm); color:var(--muted); display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
           <span>Full <strong>Master Cheat Sheets PDF</strong> + Offline ZIP included in Pro Vault ($19.99).</span>
-          <a class="btn btn-primary" href="${getCheckoutUrl("cert_detail", cert.slug)}">Get Full PDF + 3,700 Qs →</a>
+          <a class="btn btn-primary" href="${getCheckoutUrl("cert_detail", cert.slug)}">Get Full PDF + 4,220 Qs →</a>
         </div>
       `;
     })
@@ -709,12 +719,12 @@ function finishExam() {
   const upsellCheckoutUrl = getCheckoutUrl("results_upsell", STATE.activeCert.slug);
   const upsellBanner = !STATE.isPro
     ? `<div class="cro-paywall">
-         <span class="badge badge-brand">PRO ALL-ACCESS VAULT · $699+ VALUE → $19.99 (97% OFF)</span>
+         <span class="badge badge-brand">PRO ALL-ACCESS VAULT · $799+ VALUE → $19.99 (97% OFF)</span>
          <span class="badge badge-warning" style="margin-left:0.35rem;">RETAKE PROTECTION: $${examFee} EXAM FEE VS $19.99 (${retakeSavingsPct}% CHEAPER THAN 1 RETAKE)</span>
          <h3>${passed ? tr("results_upsell_title_pass", { code: escapeHtml(STATE.activeCert.code) }) : tr("results_upsell_title_fail", { code: escapeHtml(STATE.activeCert.code), fee: examFee })}</h3>
          <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
            You just completed the 15-question Free Diagnostic (<strong>${pct}%</strong>). Instead of $49.99 per course or paying <strong>$${examFee} USD</strong> for an exam retake, unlock the remaining
-           <strong>${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios</strong> plus all 13 other AWS, Azure, GCP, CompTIA &amp; Anthropic exams (<strong>3,700 scenarios · 56 timed mocks + Master Cheat Sheets PDF</strong>) for one single $19.99 payment.
+           <strong>${remainingCertQs} ${escapeHtml(STATE.activeCert.code)} scenarios</strong> plus all 15 other AWS, Azure, GCP, CompTIA &amp; Anthropic exams (<strong>4,220 scenarios · 64 timed mocks + Master Cheat Sheets PDF</strong>) for one single $19.99 payment.
          </p>
          ${weakest ? `<div class="cro-gap-alert">
            <strong>Biggest Exam Risk Detected:</strong> ${escapeHtml(weakest.dom)} (<strong>${weakest.dpct}%</strong> · ${weakest.ok}/${weakest.total} correct${scoreGap > 0 ? ` · <strong>−${scoreGap}% below ${STATE.activeCert.pass_pct}% pass bar</strong>` : ""}).
@@ -746,8 +756,8 @@ function finishExam() {
              <span>Timed ${STATE.activeCert.duration_min}-min exam mode + instant study explanations for ${escapeHtml(STATE.activeCert.code)}.</span>
            </div>
            <div class="cro-teaser-locked">
-             <strong>🔒 All 14 Cloud, AI &amp; Security Blueprints</strong>
-             <span>Azure AI-103 &amp; AI-901, GCP GenAI Leader, 8 AWS (AIP-C01 Pro, DVA-C03, SAA-C03, AIF-C01, MLA-C01, DEA-C01, DVA-C02, CLF-C02), CompTIA Security+ SY0-801, CompTIA SecAI+ &amp; Claude CCAR-F.</span>
+             <strong>🔒 All 16 Cloud, AI &amp; Security Blueprints</strong>
+             <span>Azure AI-103 &amp; AI-901, GCP GenAI Leader, 9 AWS (AIP-C01 Pro, DVA-C03, SAA-C03, AIF-C01, MLA-C01, DEA-C01, DVA-C02, CLF-C02), CompTIA Security+ SY0-801, CompTIA SecAI+ &amp; Claude CCAR-F.</span>
            </div>
            <div class="cro-teaser-locked">
              <strong>🔒 Offline Bundle + Cheat Sheets PDF</strong>
@@ -769,7 +779,7 @@ function finishExam() {
                  <td><strong>Question Bank</strong></td>
                  <td>15 Qs / cert (210 total)</td>
                  <td>240–360 Qs (1 cert only)</td>
-                 <td><strong>3,700 Qs (All 14 Certs · 56 Mocks)</strong></td>
+                 <td><strong>4,220 Qs (All 16 Certs · 64 Mocks)</strong></td>
                </tr>
                <tr>
                  <td><strong>Offline &amp; Cheat Sheets</strong></td>
@@ -780,7 +790,7 @@ function finishExam() {
                <tr>
                  <td><strong>Price &amp; Access</strong></td>
                  <td>$0 (No login)</td>
-                 <td>$49.99 per cert ($699+ for 14)</td>
+                 <td>$49.99 per cert ($799+ for 14)</td>
                  <td><strong>$19.99 One-Time (97% Off)</strong></td>
                </tr>
              </tbody>
@@ -1033,7 +1043,7 @@ function downloadScorecardPng({ cert, examLabel, pct, passed, correctCount, tota
   ctx.textAlign = "right";
   ctx.fillStyle = "#94a3b8";
   ctx.font = "14px Inter, Arial, sans-serif";
-  ctx.fillText("210 Free Scenarios · 3,700 Pro Vault Questions · AWS · Azure · GCP · CompTIA · Claude", W - 44, 498);
+  ctx.fillText("240 Free Scenarios · 4,220 Pro Vault Questions · AWS · Azure · GCP · CompTIA · Claude", W - 44, 498);
   ctx.textAlign = "left";
 
   const link = document.createElement("a");
@@ -1102,12 +1112,12 @@ function renderFlashcard() {
       <span class="badge badge-success">ACTIVE-RECALL COMPLETE · ${escapeHtml(cert.code)}</span>
       <h2 style="margin:0.5rem 0 0.35rem;">You Mastered All ${STATE.flashTotal} ${escapeHtml(cert.code)} Flashcards!</h2>
       <p style="margin:0 0 1rem; color:var(--muted); font-size:var(--fs-sm);">
-        Lock in your speed before exam day by running a full timed exam or unlocking all <strong>3,700 scenarios + Master Cheat Sheets PDF</strong> ($19.99 one-time).
+        Lock in your speed before exam day by running a full timed exam or unlocking all <strong>4,220 scenarios + Master Cheat Sheets PDF</strong> ($19.99 one-time).
       </p>
       <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
         <button class="btn btn-primary" type="button" id="btnFlashRestart">Practice Deck Again</button>
         <button class="btn" type="button" id="btnFlashTimed">Take Timed 15-Q Test</button>
-        ${!STATE.isPro ? `<a class="btn btn-primary" href="${getCheckoutUrl("flashcards_complete", cert.slug)}">Unlock All 3,700 Qs ($19.99) →</a>` : ""}
+        ${!STATE.isPro ? `<a class="btn btn-primary" href="${getCheckoutUrl("flashcards_complete", cert.slug)}">Unlock All 4,220 Qs ($19.99) →</a>` : ""}
         <a class="btn btn-ghost" href="${escapeHtml(kdp.url)}" target="_blank" rel="noopener">Amazon Book →</a>
         ${udemyUrl ? `<a class="btn btn-ghost" href="${escapeHtml(udemyUrl)}" target="_blank" rel="noopener">Udemy ($12.99 Launch Deal) →</a>` : ""}
       </div>
@@ -1216,7 +1226,7 @@ async function activateLicenseKey() {
       updatePlanUI();
       renderCatalog();
       msg.style.color = "var(--success)";
-      msg.textContent = "✓ AES-256 Pro Vault unlocked (All 3,700 questions & 56 full exams active!).";
+      msg.textContent = "✓ AES-256 Pro Vault unlocked (All 4,220 questions & 64 full exams active!).";
       setTimeout(() => $("modalPro").classList.add("hidden"), 900);
       return;
     }
@@ -1246,7 +1256,7 @@ async function activateLicenseKey() {
       updatePlanUI();
       renderCatalog();
       msg.style.color = "var(--success)";
-      msg.textContent = "✓ License verified! All 3,700 questions unlocked.";
+      msg.textContent = "✓ License verified! All 4,220 questions unlocked.";
       setTimeout(() => $("modalPro").classList.add("hidden"), 900);
     } else {
       msg.style.color = "var(--danger)";
@@ -1291,6 +1301,8 @@ const CERT_EXAM_FEES = {
   "comptia-sy0-801": 404,
   "claude-ccar-f": 200,
   "comptia-secai-cy0-001": 404,
+  "aws-sap-c03": 300,
+  "azure-ai-300": 165,
 };
 
 function initReadinessCalculator(preselectSlug) {
@@ -1401,8 +1413,8 @@ function renderPromoBanner() {
     el.innerHTML = `
       <div>
         <span class="badge badge-brand">LAUNCH COUNTDOWN · ${daysToDva} DAY${daysToDva === 1 ? "" : "S"} TO AWS DVA-C03 (DEC 1, 2026)</span>
-        <div style="font-weight:700; margin-top:0.25rem;">First-Mover AWS DVA-C03 Simulator (Amazon Q Developer &amp; Bedrock Guardrails) + Free 42-Hack Cheat Sheet</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">Compare <a href="exams/aws-dva-c02-vs-dva-c03/">DVA-C02 vs DVA-C03</a> · <a href="exams/aws-associate-certifications-comparison-2026/">4 AWS Associate Certs</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 42-Hack Cheat Sheet</a></div>
+        <div style="font-weight:700; margin-top:0.25rem;">First-Mover AWS DVA-C03 Simulator (Amazon Q Developer &amp; Bedrock Guardrails) + Free 48-Hack Cheat Sheet</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Compare <a href="exams/aws-dva-c02-vs-dva-c03/">DVA-C02 vs DVA-C03</a> · <a href="exams/aws-associate-certifications-comparison-2026/">4 AWS Associate Certs</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 48-Hack Cheat Sheet</a></div>
       </div>
       <a class="btn btn-primary" href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs) →</a>
     `;
@@ -1411,7 +1423,7 @@ function renderPromoBanner() {
       <div>
         <span class="badge badge-brand">LIVE TODAY (DEC 1, 2026) · AWS DVA-C03 LAUNCH + MLA-C01 KINDLE $0</span>
         <div style="font-weight:700; margin-top:0.25rem;">AWS DVA-C03 Is Officially LIVE Today (Replacing DVA-C02) · MLA-C01 Kindle Book FREE Until Tonight ($0)</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="exams/aws-dva-c02-vs-dva-c03/">DVA-C02 vs DVA-C03 Migration</a> · <a href="https://www.amazon.com/dp/B0HS1GKQSQ" target="_blank" rel="noopener">Free MLA-C01 Kindle ($0 Today)</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 42-Hack Cheat Sheet</a></div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="exams/aws-dva-c02-vs-dva-c03/">DVA-C02 vs DVA-C03 Migration</a> · <a href="https://www.amazon.com/dp/B0HS1GKQSQ" target="_blank" rel="noopener">Free MLA-C01 Kindle ($0 Today)</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 48-Hack Cheat Sheet</a></div>
       </div>
       <a class="btn btn-primary" href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs) →</a>
     `;
@@ -1420,7 +1432,7 @@ function renderPromoBanner() {
       <div>
         <span class="badge badge-brand">FINAL HOURS TODAY (ENDS DEC 3) · $0.00 KINDLE + NEW DVA-C03 LIVE</span>
         <div style="font-weight:700; margin-top:0.25rem;">Google Cloud GenAI Leader Kindle eBook is FREE ($0) Until Tonight + New AWS DVA-C03 Book &amp; Simulator Live</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">New DVA-C03 Book (KU $0)</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 42-Hack Cheat Sheet</a></div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">New DVA-C03 Book (KU $0)</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 48-Hack Cheat Sheet</a></div>
       </div>
       <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HSL1MYYM" target="_blank" rel="noopener">Get Free GCP Kindle ($0 Today) →</a>
     `;
@@ -1429,7 +1441,7 @@ function renderPromoBanner() {
       <div>
         <span class="badge badge-brand">48H FREE KINDLE PROMO (DEC 6–7) · $0.00 · NEW AWS DVA-C03</span>
         <div style="font-weight:700; margin-top:0.25rem;">AWS Developer Associate (DVA-C03) Practice Tests Kindle eBook is FREE ($0) Dec 6–7 (260 Scenarios + 150 Q&amp;As)</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="exams/aws-dva-c03/">DVA-C03 Blueprint Guide</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 42-Hack Cheat Sheet</a></div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dva-c03&mode=study">Try DVA-C03 Free (15 Qs)</a> · <a href="exams/aws-dva-c03/">DVA-C03 Blueprint Guide</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 48-Hack Cheat Sheet</a></div>
       </div>
       <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HTK8KRM5" target="_blank" rel="noopener">Get Free DVA-C03 Kindle ($0) →</a>
     `;
@@ -1438,18 +1450,18 @@ function renderPromoBanner() {
       <div>
         <span class="badge badge-brand">48H FREE KINDLE PROMO (DEC 8–9) · $0.00 · AWS DEA-C01</span>
         <div style="font-weight:700; margin-top:0.25rem;">AWS Data Engineer Associate (DEA-C01) Practice Tests Kindle eBook is FREE ($0) Dec 8–9 (260 Scenarios + Lakehouse Guide)</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dea-c01&mode=study">Try DEA-C01 Free (15 Qs)</a> · <a href="exams/aws-dea-c01/">DEA-C01 Blueprint Guide</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 42-Hack Cheat Sheet</a></div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);"><a href="?exam=aws-dea-c01&mode=study">Try DEA-C01 Free (15 Qs)</a> · <a href="exams/aws-dea-c01/">DEA-C01 Blueprint Guide</a> · <a href="exams/free-cloud-ai-exam-cheat-sheet-2026/">Free 48-Hack Cheat Sheet</a></div>
       </div>
       <a class="btn btn-primary" href="https://www.amazon.com/dp/B0GX51KRYL" target="_blank" rel="noopener">Get Free DEA-C01 Kindle ($0) →</a>
     `;
   } else {
     el.innerHTML = `
       <div>
-        <span class="badge badge-brand">NEW DEC 2026 BLUEPRINTS · COMPTIA SY0-801 · CLAUDE CCAR-F · SECAI+ · AZURE AI-103 &amp; AZ-401</span>
-        <div style="font-weight:700; margin-top:0.25rem;">210 Free Diagnostic Questions Across 14 Blueprints + 2026–2027 Migration Guides (SY0-701→801, CySA+ &amp; AZ-401)</div>
-        <div style="font-size:var(--fs-sm); color:var(--muted);">Guides: <a href="exams/comptia-ai-security-roadmap-2026-2027/">CompTIA AI &amp; Security Roadmap</a> · <a href="exams/comptia-cysa-cs0-003-vs-cs0-004/">CySA+ CS0-003 (Dec 22) vs CS0-004</a> · <a href="exams/azure-az-400-vs-az-401-2027/">Azure AZ-400 vs AZ-401</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=pro_vault_2026" rel="noopener">Pro Vault 3,700 Qs ($19.99)</a></div>
+        <span class="badge badge-brand">16 OFFICIAL 2026–2027 BLUEPRINTS · NEW AWS SAP-C03 · AZURE AI-300 · COMPTIA SY0-801 &amp; SECAI+ · CLAUDE CCAR-F</span>
+        <div style="font-weight:700; margin-top:0.25rem;">240 Free Diagnostic Questions Across 16 Blueprints (4,220 Pro Qs) · Now With AWS SAP-C03 ($300) &amp; Azure AI-300 MLOps</div>
+        <div style="font-size:var(--fs-sm); color:var(--muted);">Guides: <a href="exams/comptia-ai-security-roadmap-2026-2027/">CompTIA AI &amp; Security Roadmap</a> · <a href="exams/comptia-cysa-cs0-003-vs-cs0-004/">CySA+ CS0-003 (Dec 22) vs CS0-004</a> · <a href="exams/azure-az-400-vs-az-401-2027/">Azure AZ-400 vs AZ-401</a> · <a href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=promo_banner&amp;utm_campaign=pro_vault_2026" rel="noopener">Pro Vault 4,220 Qs ($19.99)</a></div>
       </div>
-      <a class="btn btn-primary" href="?exam=comptia-sy0-801&mode=study">Try SY0-801 Free (15 Qs) →</a>
+      <a class="btn btn-primary" href="?exam=aws-sap-c03&mode=study">Try SAP-C03 Free (15 Qs) →</a>
     `;
   }
 }

@@ -4,14 +4,14 @@
 [![Pro Vault](https://img.shields.io/badge/Pro%20Vault-3%2C700%20Scenarios%20%2419.99-15803d?style=for-the-badge)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro)
 [![Amazon KDP Series](https://img.shields.io/badge/Kindle%20Unlimited-Free%20Companion%20Books-ff9900?style=for-the-badge)](https://www.amazon.com/author/gabrieln)
 
-Interactive, zero-login **Multi-Cloud, Cybersecurity & AI Certification Practice Exam Simulator** covering **14 official 2026–2027 exam blueprints** across **CompTIA, Anthropic Claude, AWS, Microsoft Azure, and Google Cloud** — including **CompTIA Security+ (SY0-801)**, **Claude Certified Architect Foundations (CCAR-F)**, **CompTIA SecAI+ (CY0-001)**, **Microsoft Azure AI-103**, **AWS GenAI Developer Pro (AIP-C01)**, and **AWS Developer Associate DVA-C03 (effective December 1, 2026)**.
+Interactive, zero-login **Multi-Cloud, Cybersecurity & AI Certification Practice Exam Simulator** covering **16 official 2026–2027 exam blueprints** across **CompTIA, Anthropic Claude, AWS, Microsoft Azure, and Google Cloud** — including **CompTIA Security+ (SY0-801)**, **Claude Certified Architect Foundations (CCAR-F)**, **CompTIA SecAI+ (CY0-001)**, **Microsoft Azure AI-103**, **AWS GenAI Developer Pro (AIP-C01)**, and **AWS Developer Associate DVA-C03 (effective December 1, 2026)**.
 
-> **Launch Free Online Simulator (210 Free Scenario Questions — Zero Signup):**
+> **Launch Free Online Simulator (240 Free Scenario Questions — Zero Signup):**
 > https://gabhack.github.io/cloudcert-lab/
 
 ---
 
-## 14 Official 2026–2027 Exam Blueprints & Free Practice Guides
+## 16 Official 2026–2027 Exam Blueprints & Free Practice Guides
 
 | # | Provider | Exam Code | Free Study Guide & Sample Questions | Interactive Diagnostic | Udemy Course (260 Qs) |
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@ Interactive, zero-login **Multi-Cloud, Cybersecurity & AI Certification Practice
 
 - **Real Exam Pacing & Domain Diagnostics:** Timed Exam Mode (`90`–`180` min) + Study Mode with instant explanations and automatic weakest-domain risk detection.
 - **Deep Technical Rationales:** Every question explains why the correct architecture succeeds, why every distractor fails, a **Real-World Production Use Case**, and a high-speed **Exam Hack**.
-- **Pro All-Access Vault (`$19.99` One-Time — Zero Subscription):** Unlocks all **3,700 scenarios (56 full-length mocks across 14 certs)** in-browser + downloadable offline HTML bundle + **Master Exam Hacks Cheat Sheets PDF** via [Gumroad](https://gabbler407.gumroad.com/l/cloudcert-lab-pro).
+- **Pro All-Access Vault (`$19.99` One-Time — Zero Subscription):** Unlocks all **4,220 scenarios (64 full-length mocks across 16 certs)** in-browser + downloadable offline HTML bundle + **Master Exam Hacks Cheat Sheets PDF** via [Gumroad](https://gabbler407.gumroad.com/l/cloudcert-lab-pro).
 - **Companion Amazon Kindle & Print Editions (Free on Kindle Unlimited):** [AWS & Multi-Cloud Practice Exams Series by Gabriel N.](https://www.amazon.com/author/gabrieln) · [Building Production MCP Servers & Self-Hosted AI Agents (Python & n8n Handbook)](https://www.amazon.com/dp/B0HTKF39YF)
 - **TuringTec Agent Studio (4 Live B2B AI Agent Sandboxes + 15 n8n Workflows + MCP Servers):** [TuringTec Agent Studio](https://gabhack.github.io/turingtec-agent-studio/) · [aws-finops-guard Open-Core CLI + MCP](https://github.com/gabhack/aws-finops-guard) · [Apify Cloud & FinOps MCP Suite](https://github.com/gabhack/apify-cloud-mcp-suite)
 
@@ -55,7 +55,7 @@ Interactive, zero-login **Multi-Cloud, Cybersecurity & AI Certification Practice
 - [Cloud & AI Certification Exam Traps Glossary (12 Core Distinctions)](https://gabhack.github.io/cloudcert-lab/exams/cloud-ai-exam-glossary-2026/)
 - [AWS CLF-C02 vs AIF-C01 vs SAA-C03 (Which AWS Certification First?)](https://gabhack.github.io/cloudcert-lab/exams/aws-clf-c02-vs-aif-c01-vs-saa-c03/)
 - [Azure AI-900 vs AI-901 (2026 Retirement & Microsoft Foundry Guide)](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-900-vs-ai-901/)
-- [Free 42-Hack Multi-Cloud & AI Exam Cheat Sheet (All 14 Certs)](https://gabhack.github.io/cloudcert-lab/exams/free-cloud-ai-exam-cheat-sheet-2026/)
+- [Free 48-Hack Multi-Cloud & AI Exam Cheat Sheet (All 16 Certs)](https://gabhack.github.io/cloudcert-lab/exams/free-cloud-ai-exam-cheat-sheet-2026/)
 - [AWS Associate Certs: SAA-C03 vs DVA-C03 vs DEA-C01 vs MLA-C01](https://gabhack.github.io/cloudcert-lab/exams/aws-associate-certifications-comparison-2026/)
 - [AWS GenAI Developer Pro (AIP-C01) Exam Blueprint & Prep Guide ($300 Exam)](https://gabhack.github.io/cloudcert-lab/exams/aws-aip-c01-guide/)
 - [AWS DVA-C02 vs DVA-C03 (Dec 1, 2026 Migration & GenAI Blueprint Guide)](https://gabhack.github.io/cloudcert-lab/exams/aws-dva-c02-vs-dva-c03/)
