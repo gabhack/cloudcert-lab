@@ -295,4 +295,16 @@
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
+  <url>
+    <loc>https://gabhack.github.io/cloudcert-lab/exams/aws-dva-c03-vs-azure-ai-103-vs-gcp-genai-leader/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://gabhack.github.io/cloudcert-lab/exams/aws-scs-c02-vs-scs-c03/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
 </urlset>
