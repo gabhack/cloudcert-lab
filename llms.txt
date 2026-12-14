@@ -6,7 +6,7 @@
 - Live Simulator (Español): https://gabhack.github.io/cloudcert-lab/es/
 - All Exam Guides Hub: https://gabhack.github.io/cloudcert-lab/exams/
 - Complete Single-File Knowledge Pack (llms-full.txt): https://gabhack.github.io/cloudcert-lab/llms-full.txt
-- AWS Cloud, FinOps & LLM DevTools (47 Free Calculators): https://gabhack.github.io/aws-cloud-tools/
+- AWS Cloud, FinOps & LLM DevTools (53 Free Calculators): https://gabhack.github.io/aws-cloud-tools/
 - TuringTec Agent Studio (B2B AI Agents & MCP Kits — EN / ES): https://gabhack.github.io/turingtec-agent-studio/ | https://gabhack.github.io/turingtec-agent-studio/es/
 - Apify Cloud, FinOps & SEO MCP Server Suite (Open-Source MCPs): https://github.com/gabhack/apify-cloud-mcp-suite
 - Pro All-Access Vault ($19.99 one-time, 4,220 questions + offline ZIP + Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
@@ -53,6 +53,14 @@
 - [2026–2027 Cloud & AI Certification Study Plan Generator & Path Finder](https://gabhack.github.io/cloudcert-lab/exams/cloud-cert-study-plan-generator-2026/): Free interactive week-by-week study checklist
 - [Microsoft Azure AI-102 vs AI-103 (2026–2027 Migration Guide)](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-102-vs-ai-103/): Legacy Cognitive Services vs Microsoft Foundry & Agentic AI
 - [AWS MLA-C01 vs MLA-C02 (2026–2027 Migration Guide)](https://gabhack.github.io/cloudcert-lab/exams/aws-mla-c01-vs-mla-c02/): Classical SageMaker MLOps vs Bedrock RAG & Agentic MLOps (GA Jan 14, 2027)
+- [Databricks GenAI Engineer vs Snowflake SnowPro Gen AI vs AWS AIP-C01](https://gabhack.github.io/cloudcert-lab/exams/databricks-genai-vs-snowflake-snowpro-genai/): Enterprise Lakehouse RAG (Vector Search, MLflow, Unity Catalog) vs Cortex AI & Snowpark
+- [AWS DVA-C03 vs Azure AI-103 vs GCP GenAI Leader (2026–2027)](https://gabhack.github.io/cloudcert-lab/exams/aws-dva-c03-vs-azure-ai-103-vs-gcp-genai-leader/): Developer demand, backend serverless vs Python AI agents vs Gemini strategy
+- [AWS Security Specialty SCS-C02 vs SCS-C03 (2026–2027)](https://gabhack.github.io/cloudcert-lab/exams/aws-scs-c02-vs-scs-c03/): 20% IAM, Detection/IR split, GenAI/LLM security & OCSF
+- [AWS SAA-C03 vs SAP-C03 (Associate vs Professional)](https://gabhack.github.io/cloudcert-lab/exams/aws-saa-c03-vs-sap-c03/): When to upgrade from Associate to Solutions Architect Pro
+- [Microsoft Azure AI-103 vs AI-300 (App & Agent Dev vs MLOps)](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-103-vs-ai-300/): Foundry Agent Service vs Azure ML Registries & Eval CI/CD
+- [Microsoft Azure AI-300 vs AB-731 (GenAIOps vs AI Business Leader)](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-300-vs-ab-731/): Hands-on MLOps engineering vs AI Transformation Strategy
+- [Google Cloud PMLE vs AWS MLA-C02 (2026–2027)](https://gabhack.github.io/cloudcert-lab/exams/gcp-pmle-vs-aws-mla-c02/): Vertex AI Agent Engine vs SageMaker & Bedrock MLOps
+- [AWS 50% Certification Voucher Snowball & Cost Calculator](https://gabhack.github.io/cloudcert-lab/exams/aws-50-percent-voucher-snowball-calculator/): Interactive calculator saving $225 (41%) across Foundational → Associate → Pro
 
 ## Official Udemy Practice Test Courses (260 Scenarios / 4 Full Exams Each · $12.99 Launch Deal)
 - [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117)

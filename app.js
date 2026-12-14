@@ -777,7 +777,7 @@ function finishExam() {
              <tbody>
                <tr>
                  <td><strong>Question Bank</strong></td>
-                 <td>15 Qs / cert (210 total)</td>
+                 <td>15 Qs / cert (240 total)</td>
                  <td>240–360 Qs (1 cert only)</td>
                  <td><strong>4,220 Qs (All 16 Certs · 64 Mocks)</strong></td>
                </tr>
@@ -790,8 +790,8 @@ function finishExam() {
                <tr>
                  <td><strong>Price &amp; Access</strong></td>
                  <td>$0 (No login)</td>
-                 <td>$49.99 per cert ($799+ for 14)</td>
-                 <td><strong>$19.99 One-Time (97% Off)</strong></td>
+                 <td>$49.99 per cert ($799+ for 16)</td>
+                 <td><strong>$19.99 One-Time ($1.25/cert · 97% Off)</strong></td>
                </tr>
              </tbody>
            </table>
