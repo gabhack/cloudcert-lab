@@ -308,15 +308,15 @@
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://gabhack.github.io/cloudcert-lab/exams/aws-sap-c03-vs-dop-c02/</loc>
+    <loc>https://gabhack.github.io/cloudcert-lab/exams/kubernetes-cka-vs-aws-saa-c03/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://gabhack.github.io/cloudcert-lab/exams/kubernetes-cka-vs-aws-saa-c03/</loc>
+    <loc>https://gabhack.github.io/cloudcert-lab/exams/claude-ccar-f-vs-azure-ai-103-vs-aws-aip-c01/</loc>
     <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
 </urlset>

@@ -6,7 +6,7 @@
 - Live Simulator (Español): https://gabhack.github.io/cloudcert-lab/es/
 - All Exam Guides Hub: https://gabhack.github.io/cloudcert-lab/exams/
 - Complete Single-File Knowledge Pack (llms-full.txt): https://gabhack.github.io/cloudcert-lab/llms-full.txt
-- AWS Cloud, FinOps & LLM DevTools (53 Free Calculators): https://gabhack.github.io/aws-cloud-tools/
+- AWS Cloud, FinOps & LLM DevTools (55 Free Calculators): https://gabhack.github.io/aws-cloud-tools/
 - TuringTec Agent Studio (B2B AI Agents & MCP Kits — EN / ES): https://gabhack.github.io/turingtec-agent-studio/ | https://gabhack.github.io/turingtec-agent-studio/es/
 - Apify Cloud, FinOps & SEO MCP Server Suite (Open-Source MCPs): https://github.com/gabhack/apify-cloud-mcp-suite
 - Pro All-Access Vault ($19.99 one-time, 4,220 questions + offline ZIP + Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
@@ -61,6 +61,10 @@
 - [Microsoft Azure AI-300 vs AB-731 (GenAIOps vs AI Business Leader)](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-300-vs-ab-731/): Hands-on MLOps engineering vs AI Transformation Strategy
 - [Google Cloud PMLE vs AWS MLA-C02 (2026–2027)](https://gabhack.github.io/cloudcert-lab/exams/gcp-pmle-vs-aws-mla-c02/): Vertex AI Agent Engine vs SageMaker & Bedrock MLOps
 - [AWS 50% Certification Voucher Snowball & Cost Calculator](https://gabhack.github.io/cloudcert-lab/exams/aws-50-percent-voucher-snowball-calculator/): Interactive calculator saving $225 (41%) across Foundational → Associate → Pro
+
+- [Claude CCAR-F vs Azure AI-103 vs AWS AIP-C01 (Agentic AI & MCP 2026–2027)](https://gabhack.github.io/cloudcert-lab/exams/claude-ccar-f-vs-azure-ai-103-vs-aws-aip-c01/): MCP tool design, agentic loops, Microsoft Foundry vs Bedrock AgentCore & fees ($200 vs $165 vs $300)
+- [AWS SAP-C03 vs DOP-C02 (Solutions Architect Pro vs DevOps Pro)](https://gabhack.github.io/cloudcert-lab/exams/aws-sap-c03-vs-dop-c02/): Multi-account design & Bedrock RAG vs CI/CD, IaC & SRE automation ($300 exam)
+- [Kubernetes CKA vs AWS SAA-C03 (2026–2027 Career ROI)](https://gabhack.github.io/cloudcert-lab/exams/kubernetes-cka-vs-aws-saa-c03/): 100% live terminal CLI ($395–$445 w/ free retake) vs 65-MCQ broad AWS architecture ($150)
 
 ## Official Udemy Practice Test Courses (260 Scenarios / 4 Full Exams Each · $12.99 Launch Deal)
 - [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117)
