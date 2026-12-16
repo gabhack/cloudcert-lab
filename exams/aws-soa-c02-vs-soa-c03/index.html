@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AWS CloudOps Engineer Associate (SOA-C03) vs SysOps (SOA-C02) (2026–2027): ECS/EKS &amp; Multi-Account | CloudCert Lab</title>
+  <meta name="description" content="Compare retired AWS SysOps Administrator (SOA-C02) vs active AWS CloudOps Engineer Associate (SOA-C03): 5 domains, ECS/EKS containers, Systems Manager automation, multi-account governance &amp; free practice tests." />
+  <link rel="canonical" href="https://gabhack.github.io/cloudcert-lab/exams/aws-soa-c02-vs-soa-c03/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="AWS CloudOps Engineer Associate (SOA-C03) vs SysOps (SOA-C02) (2026–2027)" />
+  <meta property="og:description" content="What changed when AWS rebranded SysOps (SOA-C02) to CloudOps Engineer Associate (SOA-C03): containers (ECS/EKS), multi-account ops, IaC automation &amp; observability." />
+  <meta property="og:url" content="https://gabhack.github.io/cloudcert-lab/exams/aws-soa-c02-vs-soa-c03/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudCert Lab", "item": "https://gabhack.github.io/cloudcert-lab/"}, {"@type": "ListItem", "position": 2, "name": "Exam Guides", "item": "https://gabhack.github.io/cloudcert-lab/exams/"}, {"@type": "ListItem", "position": 3, "name": "AWS CloudOps SOA-C03 vs SysOps SOA-C02", "item": "https://gabhack.github.io/cloudcert-lab/exams/aws-soa-c02-vs-soa-c03/"}]}, {"@type": "Article", "headline": "AWS CloudOps Engineer Associate (SOA-C03) vs SysOps (SOA-C02) (2026–2027)", "description": "Complete blueprint guide to the AWS rebrand from SysOps Administrator (SOA-C02) to CloudOps Engineer Associate (SOA-C03).", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "CloudCert Lab"}, "mainEntityOfPage": "https://gabhack.github.io/cloudcert-lab/exams/aws-soa-c02-vs-soa-c03/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When did AWS SysOps SOA-C02 retire?", "acceptedAnswer": {"@type": "Answer", "text": "AWS SysOps Administrator Associate (SOA-C02) retired on September 29, 2025, replaced by AWS Certified CloudOps Engineer Associate (SOA-C03)."}}, {"@type": "Question", "name": "What are the biggest technical additions in AWS CloudOps SOA-C03?", "acceptedAnswer": {"@type": "Answer", "text": "SOA-C03 adds full operational scope for containers (Amazon ECS and Amazon EKS), multi-account/multi-region management (AWS Organizations, Control Tower), deeper Systems Manager/CloudFormation automation, and cross-account CloudWatch observability across 5 domains."}}]}]}</script>
+  <script>
+    (function () {
+      var t = localStorage.getItem("cloudcert_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8NYSKT483"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8NYSKT483');
+    document.addEventListener('click', function(e){
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if(!a) return;
+      var h = a.getAttribute('href') || '';
+      if(h.includes('gumroad.com')) gtag('event', 'click_gumroad_checkout', {link_url: h});
+      else if(h.includes('amazon.com')) gtag('event', 'click_kdp_book', {link_url: h});
+    });
+  </script>
+</head>
+<body class="has-sticky-cro">
+  <div class="accent-bar" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-group" href="../../" style="text-decoration:none; color:inherit;">
+        <div class="brand-mark">CC</div>
+        <div>
+          <div class="brand-title">CloudCert Lab</div>
+          <div class="brand-sub">AWS Operations · SOA-C02 vs SOA-C03</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn" href="../../?exam=aws-saa-c03&amp;mode=study">Free AWS Associate Qs</a>
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-soa-c02-vs-soa-c03">Unlock 4,220 Qs ($19.99)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="exam-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../">All 16 Cloud, AI &amp; Security Certs</a>
+      <span>/</span>
+      <a href="../">Exam Guides</a>
+      <span>/</span>
+      <span>AWS CloudOps SOA-C03 vs SysOps SOA-C02 (2026–2027)</span>
+    </nav>
+
+    <section class="card hero">
+      <div>
+        <span class="badge badge-brand">AWS CLOUDOPS ENGINEER ASSOCIATE · SOA-C03 ACTIVE</span>
+        <h1>AWS CloudOps Engineer (SOA-C03) vs SysOps (SOA-C02): What Changed?</h1>
+        <p><strong>BLUF:</strong> AWS retired <strong>SysOps Administrator (SOA-C02)</strong> and rebranded the operations track as <strong>AWS Certified CloudOps Engineer – Associate (SOA-C03)</strong> ($150, 65 Qs, 130 min, 720 pass bar). SOA-C03 reorganizes into <strong>5 domains</strong> and brings <strong>Amazon ECS/EKS containers</strong>, multi-account AWS Organizations/Control Tower operations, Systems Manager IaC remediation, and cross-account observability into full scope.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:0.55rem; min-width:235px;">
+        <a class="btn btn-primary" href="../aws-50-percent-voucher-snowball-calculator/">Cut $150 Fee to $75 (50% Voucher) →</a>
+        <a class="btn" href="../aws-sap-c03-vs-dop-c02/">Next Step: SAP-C03 vs DOP-C02 Pro</a>
+        <a class="btn btn-ghost" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-soa-c02-vs-soa-c03">Pro Vault — 4,220 Qs ($19.99)</a>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1.25rem; overflow-x:auto;">
+      <h2 style="margin:0 0 0.55rem; font-size:1.15rem;">Key Changes: SOA-C02 vs SOA-C03</h2>
+      <table class="domain-table">
+        <thead>
+          <tr>
+            <th>Exam Area</th>
+            <th>SysOps Administrator (SOA-C02 — Retired)</th>
+            <th>CloudOps Engineer (SOA-C03 — Active)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Compute Focus</strong></td><td>Primarily EC2 virtual machines &amp; ASGs</td><td>EC2 + <strong>Amazon ECS &amp; Amazon EKS container operations</strong></td></tr>
+          <tr><td><strong>Account Scope</strong></td><td>Mostly single-account operations</td><td><strong>Multi-account &amp; multi-region</strong> (Organizations, Control Tower)</td></tr>
+          <tr><td><strong>Remediation &amp; IaC</strong></td><td>Mix of console &amp; basic CloudFormation</td><td><strong>Automated Systems Manager, CloudFormation &amp; EventBridge remediation</strong></td></tr>
+          <tr><td><strong>Observability</strong></td><td>Single-account CloudWatch &amp; CloudTrail</td><td><strong>Cross-account CloudWatch dashboards, CloudTrail Insights &amp; IR</strong></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="cro-paywall">
+      <span class="badge badge-brand">ALL 16 CERTIFICATIONS · 4,220 PRO SCENARIOS · $19.99 ONE-TIME</span>
+      <h3>Master AWS Associate, Pro, Security &amp; AI Tracks in One Vault</h3>
+      <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);">
+        Unlock 64 full timed mocks across <strong>16 AWS, Azure, GCP, CompTIA &amp; Claude certifications (4,220 Qs)</strong> + Offline HTML Simulator ZIP + Master Cheat Sheets PDF for <strong>$19.99 one-time</strong>.
+      </p>
+      <div style="display:flex; gap:0.65rem; flex-wrap:wrap; margin-top:0.9rem;">
+        <a class="btn btn-primary" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=exam_guide&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-soa-c02-vs-soa-c03">Unlock Pro Vault ($19.99 One-Time) →</a>
+        <a class="btn" href="https://gabhack.github.io/aws-cloud-tools/" target="_blank" rel="noopener">Explore 60 Free AWS &amp; AI FinOps Calculators →</a>
+      </div>
+    </section>
+
+    <footer class="seo-footer">
+      <div class="seo-footer-grid">
+        <div>
+          <h4>AWS Operations &amp; Architecture Guides</h4>
+          <ul>
+            <li><a href="../aws-saa-c03-vs-sap-c03/">AWS SAA-C03 vs SAP-C03</a></li>
+            <li><a href="../aws-sap-c03-vs-dop-c02/">AWS SAP-C03 vs DOP-C02 Pro</a></li>
+            <li><a href="../hashicorp-terraform-003-vs-004/">Terraform Associate 003 vs 004</a></li>
+            <li><a href="../aws-50-percent-voucher-snowball-calculator/">AWS 50% Voucher Snowball Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Free AWS FinOps Tools (60 Live!)</h4>
+          <ul>
+            <li><a href="https://gabhack.github.io/aws-cloud-tools/tools/aws-opensearch-serverless-vs-managed-ec2-calculator/" target="_blank" rel="noopener">OpenSearch Serverless vs Managed EC2</a></li>
+            <li><a href="https://gabhack.github.io/aws-cloud-tools/tools/aws-network-firewall-vs-nat-gateway-calculator/" target="_blank" rel="noopener">Network Firewall + NAT Gateway Waiver</a></li>
+            <li><a href="https://gabhack.github.io/aws-cloud-tools/tools/aws-aurora-scale-to-zero-vs-rds-postgres-calculator/" target="_blank" rel="noopener">Aurora Scale-to-Zero vs RDS PostgreSQL</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="seo-footer-bottom">
+        <span>© 2026 CloudCert Lab by TuringTec · Updated 2026-12-16</span>
+        <span><a href="../../">Simulator Home</a> · <a href="../">All Exam Guides</a></span>
+      </div>
+    </footer>
+  </main>
+
+  <div class="sticky-cro-bar" role="region" aria-label="Pro Vault offer">
+    <div class="sticky-cro-inner">
+      <span><strong>Studying AWS CloudOps / Associate?</strong> Unlock 4,220 Pro scenarios (16 certs + Master PDF) for $19.99 one-time.</span>
+      <a class="btn btn-primary btn-sm" href="https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&amp;utm_source=cloudcert_lab&amp;utm_medium=sticky_bar&amp;utm_campaign=pro_vault_2026&amp;utm_content=aws-soa-c02-vs-soa-c03">Unlock Pro Vault ($19.99) →</a>
+    </div>
+  </div>
+</body>
+</html>
