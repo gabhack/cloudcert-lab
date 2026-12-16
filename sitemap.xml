@@ -320,12 +320,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://gabhack.github.io/cloudcert-lab/exams/terraform-associate-003-vs-004/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
     <loc>https://gabhack.github.io/cloudcert-lab/exams/hashicorp-terraform-003-vs-004/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -333,12 +327,6 @@
   </url>
   <url>
     <loc>https://gabhack.github.io/cloudcert-lab/exams/aws-soa-c02-vs-soa-c03/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://gabhack.github.io/cloudcert-lab/exams/aws-dea-c01-vs-gcp-pde/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>

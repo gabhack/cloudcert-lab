@@ -1,7 +1,7 @@
 # CloudCert Lab — Free Multi-Cloud & AI Certification Exam Simulator (2026–2027)
 
 [![Live Simulator](https://img.shields.io/badge/Live%20Simulator-Launch%20Free%20Now-1c69d4?style=for-the-badge)](https://gabhack.github.io/cloudcert-lab/)
-[![Pro Vault](https://img.shields.io/badge/Pro%20Vault-3%2C700%20Scenarios%20%2419.99-15803d?style=for-the-badge)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro)
+[![Pro Vault](https://img.shields.io/badge/Pro%20Vault-4%2C220%20Scenarios%20%2419.99-15803d?style=for-the-badge)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro)
 [![Amazon KDP Series](https://img.shields.io/badge/Kindle%20Unlimited-Free%20Companion%20Books-ff9900?style=for-the-badge)](https://www.amazon.com/author/gabrieln)
 
 Interactive, zero-login **Multi-Cloud, Cybersecurity & AI Certification Practice Exam Simulator** covering **16 official 2026–2027 exam blueprints** across **CompTIA, Anthropic Claude, AWS, Microsoft Azure, and Google Cloud** — including **CompTIA Security+ (SY0-801)**, **Claude Certified Architect Foundations (CCAR-F)**, **CompTIA SecAI+ (CY0-001)**, **Microsoft Azure AI-103**, **AWS GenAI Developer Pro (AIP-C01)**, and **AWS Developer Associate DVA-C03 (effective December 1, 2026)**.
@@ -29,6 +29,8 @@ Interactive, zero-login **Multi-Cloud, Cybersecurity & AI Certification Practice
 | 12 | **CompTIA** | `SY0-801` *(Security+ V8 · 360 Qs)* | [CompTIA Security+ SY0-801 Free Guide](https://gabhack.github.io/cloudcert-lab/exams/comptia-sy0-801/) | [Launch 15 Free Qs](https://gabhack.github.io/cloudcert-lab/?exam=comptia-sy0-801&mode=study) | [Pro Vault ($19.99)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro) · [Kindle](https://www.amazon.com/author/gabrieln) |
 | 13 | **Anthropic** | `CCAR-F` *(Claude Architect · 240 Qs)* | [Claude CCAR-F Free Guide & Questions](https://gabhack.github.io/cloudcert-lab/exams/claude-ccar-f/) | [Launch 15 Free Qs](https://gabhack.github.io/cloudcert-lab/?exam=claude-ccar-f&mode=study) | [Pro Vault ($19.99)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro) · [MCP Book](https://www.amazon.com/dp/B0HTKF39YF) |
 | 14 | **CompTIA** | `SecAI+ CY0-001` *(AI Security · 240 Qs)* | [CompTIA SecAI+ Free Guide & Questions](https://gabhack.github.io/cloudcert-lab/exams/comptia-secai-cy0-001/) | [Launch 15 Free Qs](https://gabhack.github.io/cloudcert-lab/?exam=comptia-secai-cy0-001&mode=study) | [Pro Vault ($19.99)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro) · [MCP Book](https://www.amazon.com/dp/B0HTKF39YF) |
+| 15 | **AWS** | `SAP-C03` *($300 Pro · Nov 17, 2026)* | [AWS SAP-C03 Free Guide & Questions](https://gabhack.github.io/cloudcert-lab/exams/aws-sap-c03/) | [Launch 15 Free Qs](https://gabhack.github.io/cloudcert-lab/?exam=aws-sap-c03&mode=study) | [Pro Vault ($19.99)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro) · [AWS Series](https://www.amazon.com/dp/B0HRVB8PZ3) |
+| 16 | **Microsoft Azure** | `AI-300` *(MLOps & GenAIOps · 260 Qs)* | [Azure AI-300 Free Guide & Questions](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-300/) | [Launch 15 Free Qs](https://gabhack.github.io/cloudcert-lab/?exam=azure-ai-300&mode=study) | [Pro Vault ($19.99)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro) · [Azure Series](https://www.amazon.com/dp/B0HV81FR33) |
 
 ---
 
@@ -41,6 +43,8 @@ Interactive, zero-login **Multi-Cloud, Cybersecurity & AI Certification Practice
 - **TuringTec Agent Studio (4 Live B2B AI Agent Sandboxes + 15 n8n Workflows + MCP Servers):** [TuringTec Agent Studio](https://gabhack.github.io/turingtec-agent-studio/) · [aws-finops-guard Open-Core CLI + MCP](https://github.com/gabhack/aws-finops-guard) · [Apify Cloud & FinOps MCP Suite](https://github.com/gabhack/apify-cloud-mcp-suite)
 
 ### 2026–2027 Comparison & Migration Guides
+- [AWS CloudOps Engineer (SOA-C03) vs SysOps (SOA-C02)](https://gabhack.github.io/cloudcert-lab/exams/aws-soa-c02-vs-soa-c03/)
+- [HashiCorp Terraform Associate (003 vs 004 · Terraform v1.12 & Ephemeral Values)](https://gabhack.github.io/cloudcert-lab/exams/hashicorp-terraform-003-vs-004/)
 - [CompTIA AI & Security Roadmap 2026–2027 (SY0-801, CySA+ CS0-004, SecAI+, DataAI & AgentOps+)](https://gabhack.github.io/cloudcert-lab/exams/comptia-ai-security-roadmap-2026-2027/)
 - [CompTIA CySA+ CS0-003 (Retires Dec 22, 2026) vs CS0-004](https://gabhack.github.io/cloudcert-lab/exams/comptia-cysa-cs0-003-vs-cs0-004/)
 - [CompTIA Security+ SY0-701 vs SY0-801 (V8 Live + Jun 11, 2027 Retirement)](https://gabhack.github.io/cloudcert-lab/exams/comptia-sy0-701-vs-sy0-801/)

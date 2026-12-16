@@ -6,7 +6,7 @@
 - Live Simulator (Español): https://gabhack.github.io/cloudcert-lab/es/
 - All Exam Guides Hub: https://gabhack.github.io/cloudcert-lab/exams/
 - Complete Single-File Knowledge Pack (llms-full.txt): https://gabhack.github.io/cloudcert-lab/llms-full.txt
-- AWS Cloud, FinOps & LLM DevTools (55 Free Calculators): https://gabhack.github.io/aws-cloud-tools/
+- AWS Cloud, FinOps & LLM DevTools (60 Free Calculators): https://gabhack.github.io/aws-cloud-tools/
 - TuringTec Agent Studio (B2B AI Agents & MCP Kits — EN / ES): https://gabhack.github.io/turingtec-agent-studio/ | https://gabhack.github.io/turingtec-agent-studio/es/
 - Apify Cloud, FinOps & SEO MCP Server Suite (Open-Source MCPs): https://github.com/gabhack/apify-cloud-mcp-suite
 - Pro All-Access Vault ($19.99 one-time, 4,220 questions + offline ZIP + Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
@@ -65,6 +65,11 @@
 - [Claude CCAR-F vs Azure AI-103 vs AWS AIP-C01 (Agentic AI & MCP 2026–2027)](https://gabhack.github.io/cloudcert-lab/exams/claude-ccar-f-vs-azure-ai-103-vs-aws-aip-c01/): MCP tool design, agentic loops, Microsoft Foundry vs Bedrock AgentCore & fees ($200 vs $165 vs $300)
 - [AWS SAP-C03 vs DOP-C02 (Solutions Architect Pro vs DevOps Pro)](https://gabhack.github.io/cloudcert-lab/exams/aws-sap-c03-vs-dop-c02/): Multi-account design & Bedrock RAG vs CI/CD, IaC & SRE automation ($300 exam)
 - [Kubernetes CKA vs AWS SAA-C03 (2026–2027 Career ROI)](https://gabhack.github.io/cloudcert-lab/exams/kubernetes-cka-vs-aws-saa-c03/): 100% live terminal CLI ($395–$445 w/ free retake) vs 65-MCQ broad AWS architecture ($150)
+
+- [AWS CloudOps Engineer (SOA-C03) vs SysOps (SOA-C02)](https://gabhack.github.io/cloudcert-lab/exams/aws-soa-c02-vs-soa-c03/): ECS/EKS, multi-account governance & CloudOps transition guide
+- [HashiCorp Terraform Associate (003 vs 004)](https://gabhack.github.io/cloudcert-lab/exams/hashicorp-terraform-003-vs-004/): Terraform v1.12, ephemeral values, write-only args & HCP Terraform Projects
+
+- [AWS DEA-C01 vs Google Cloud PDE (2026–2027)](https://gabhack.github.io/cloudcert-lab/exams/aws-dea-c01-vs-gcp-pde/): Glue/Redshift/Iceberg vs BigQuery/Dataflow ($150 vs $200)
 
 ## Official Udemy Practice Test Courses (260 Scenarios / 4 Full Exams Each · $12.99 Launch Deal)
 - [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117)
