@@ -318,6 +318,9 @@
         <p style="margin:0; color:var(--muted); font-size:var(--fs-sm);" data-i18n="pricing_sub">
           Compare starting free with zero account, buying 16 separate courses ($799+), or unlocking the complete 2026–2027 Pro All-Access Vault.
         </p>
+        <div style="margin:0.75rem 0 0.25rem;">
+          <div data-trm-badge data-trm-switcher="true" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(37,99,235,0.1);border:1px solid rgba(37,99,235,0.28);font-size:0.78rem;font-weight:600;"></div>
+        </div>
 
         <div class="pricing-grid">
           <div class="pricing-card">
@@ -340,7 +343,8 @@
             <div>
               <span class="badge badge-warning" data-i18n="p2_tag">BEST VALUE · 97% OFF VS INDIVIDUAL COURSES</span>
               <h3 style="margin:0.5rem 0 0; font-size:1.1rem;" data-i18n="p2_name">Pro All-Access Vault</h3>
-              <div class="pricing-price" style="color:var(--brand);">$19.99 <span data-i18n="p2_unit">one-time ($1.25/cert) · lifetime 2026–2027 access</span></div>
+              <div class="pricing-price" style="color:var(--brand);"><span data-price-usd="19.99">$19.99</span> <span data-i18n="p2_unit">one-time ($1.25/cert) · lifetime 2026–2027 access</span></div>
+              <div style="font-size:0.76rem;color:var(--muted);margin:-0.35rem 0 0.55rem;" data-price-ref-usd="19.99"></div>
               <ul class="pricing-list">
                 <li><span class="ok">✓</span><span><strong>All 16 Cloud, AI &amp; Security Blueprints</strong> (CompTIA SY0-801 &amp; SecAI+, Claude CCAR-F, Azure AI-103/901, GCP, 9 AWS)</span></li>
                 <li><span class="ok">✓</span><span><strong>4,220 Scenarios · 64 Full Timed Mocks</strong></span></li>
@@ -359,7 +363,7 @@
             <div>
               <span class="badge badge-info" data-i18n="p3_tag">SINGLE-COURSE ALTERNATIVE</span>
               <h3 style="margin:0.5rem 0 0; font-size:1.05rem;" data-i18n="p3_name">16 Separate Courses / Subs</h3>
-              <div class="pricing-price">$799+ <span data-i18n="p3_unit">($49.99/cert or $29/mo sub)</span></div>
+              <div class="pricing-price"><span data-price-usd="799" data-price-plus="true">$799+</span> <span data-i18n="p3_unit">($49.99/cert or $29/mo sub)</span></div>
               <ul class="pricing-list">
                 <li><span class="ok">✓</span><span>240–360 Qs per single certification on Udemy</span></li>
                 <li><span class="no">—</span><span>$49.99 each if bought individually (16 × $49.99)</span></li>
@@ -695,6 +699,7 @@
     </div>
   </aside>
 
+  <script src="turing-pricing.js" defer></script>
   <script src="i18n.js" defer></script>
   <script src="app.js" defer></script>
 </body>
