@@ -70,6 +70,8 @@
 - [HashiCorp Terraform Associate (003 vs 004)](https://gabhack.github.io/cloudcert-lab/exams/hashicorp-terraform-003-vs-004/): Terraform v1.12, ephemeral values, write-only args & HCP Terraform Projects
 
 - [AWS DEA-C01 vs Google Cloud PDE (2026–2027)](https://gabhack.github.io/cloudcert-lab/exams/aws-dea-c01-vs-gcp-pde/): Glue/Redshift/Iceberg vs BigQuery/Dataflow ($150 vs $200)
+- [AWS CLF-C02 vs Azure AZ-900 vs GCP Cloud Digital Leader (2026–2027)](https://gabhack.github.io/cloudcert-lab/exams/aws-clf-c02-vs-azure-az-900-vs-gcp-cdl/): Foundational cloud cost ($99–$100), lifetime AZ-900 validity & AWS 50% voucher ROI
+- [Azure AI-102 (Retired) vs Azure AI-103 vs AWS AIP-C01 & AIF-C01](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-102-vs-ai-103-vs-aws-aip-c01-aif-c01/): AI-102 retirement migration to Azure AI Foundry agents & Amazon Bedrock Pro
 
 ## Official Udemy Practice Test Courses (260 Scenarios / 4 Full Exams Each · $12.99 Launch Deal)
 - [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117)
