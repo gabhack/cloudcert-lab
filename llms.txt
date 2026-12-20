@@ -73,6 +73,7 @@
 - [AWS CLF-C02 vs Azure AZ-900 vs GCP Cloud Digital Leader (2026–2027)](https://gabhack.github.io/cloudcert-lab/exams/aws-clf-c02-vs-azure-az-900-vs-gcp-cdl/): Foundational cloud cost ($99–$100), lifetime AZ-900 validity & AWS 50% voucher ROI
 - [Azure AI-102 (Retired) vs Azure AI-103 vs AWS AIP-C01 & AIF-C01](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-102-vs-ai-103-vs-aws-aip-c01-aif-c01/): AI-102 retirement migration to Azure AI Foundry agents & Amazon Bedrock Pro
 - [CompTIA Security+ SY0-801 vs CySA+ CS0-004 vs AWS SCS-C03](https://gabhack.github.io/cloudcert-lab/exams/comptia-sy0-801-vs-cysa-cs0-004-vs-aws-scs-c03/): Exam costs ($439/$579 retake vs $300/$150 AWS voucher), CS0-003 Dec 22 retirement & SOC/Cloud Security roles
+- [Claude Certified Architect (CCAR-F) vs AWS AIP-C01](https://gabhack.github.io/cloudcert-lab/exams/claude-ccar-f-vs-aws-aip-c01/): $125 CPN portal / 720 pass / 18% MCP vs $300 AWS Bedrock Pro / 750 pass
 
 ## Official Udemy Practice Test Courses (260 Scenarios / 4 Full Exams Each · $12.99 Launch Deal)
 - [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117)
