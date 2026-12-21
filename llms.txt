@@ -75,6 +75,7 @@
 - [CompTIA Security+ SY0-801 vs CySA+ CS0-004 vs AWS SCS-C03](https://gabhack.github.io/cloudcert-lab/exams/comptia-sy0-801-vs-cysa-cs0-004-vs-aws-scs-c03/): Exam costs ($439/$579 retake vs $300/$150 AWS voucher), CS0-003 Dec 22 retirement & SOC/Cloud Security roles
 - [Claude Certified Architect (CCAR-F) vs AWS AIP-C01](https://gabhack.github.io/cloudcert-lab/exams/claude-ccar-f-vs-aws-aip-c01/): $125 CPN portal / 720 pass / 18% MCP vs $300 AWS Bedrock Pro / 750 pass
 - [AWS MLA-C02 (GA Jan 14, 2027) vs SAA-C03 vs DVA-C03 vs DEA-C01](https://gabhack.github.io/cloudcert-lab/exams/aws-mla-c02-vs-saa-c03-dva-c03-dea-c01-2027/): 2027 salary ranges ($135k–$165k+ for MLA-C02), job volume & KDP prep books
+- [AWS CloudOps Engineer (SOA-C03) vs Solutions Architect (SAA-C03)](https://gabhack.github.io/cloudcert-lab/exams/aws-cloudops-soa-c03-vs-saa-c03/): $150 exam ($75 w/ voucher), 720 pass, Day-2 ops vs architecture design & salary ROI
 
 ## Official Udemy Practice Test Courses (260 Scenarios / 4 Full Exams Each · $12.99 Launch Deal)
 - [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117)
