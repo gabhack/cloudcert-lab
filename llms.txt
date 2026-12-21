@@ -6,7 +6,7 @@
 - Live Simulator (Español): https://gabhack.github.io/cloudcert-lab/es/
 - All Exam Guides Hub: https://gabhack.github.io/cloudcert-lab/exams/
 - Complete Single-File Knowledge Pack (llms-full.txt): https://gabhack.github.io/cloudcert-lab/llms-full.txt
-- AWS Cloud, FinOps & LLM DevTools (71 Free Calculators): https://gabhack.github.io/aws-cloud-tools/
+- AWS Cloud, FinOps & LLM DevTools (80 Free Calculators): https://gabhack.github.io/aws-cloud-tools/
 - TuringTec Agent Studio (B2B AI Agents & MCP Kits — EN / ES): https://gabhack.github.io/turingtec-agent-studio/ | https://gabhack.github.io/turingtec-agent-studio/es/
 - Apify Cloud, FinOps & SEO MCP Server Suite (Open-Source MCPs): https://github.com/gabhack/apify-cloud-mcp-suite
 - Pro All-Access Vault ($19.99 one-time, 4,220 questions + offline ZIP + Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
@@ -74,6 +74,7 @@
 - [Azure AI-102 (Retired) vs Azure AI-103 vs AWS AIP-C01 & AIF-C01](https://gabhack.github.io/cloudcert-lab/exams/azure-ai-102-vs-ai-103-vs-aws-aip-c01-aif-c01/): AI-102 retirement migration to Azure AI Foundry agents & Amazon Bedrock Pro
 - [CompTIA Security+ SY0-801 vs CySA+ CS0-004 vs AWS SCS-C03](https://gabhack.github.io/cloudcert-lab/exams/comptia-sy0-801-vs-cysa-cs0-004-vs-aws-scs-c03/): Exam costs ($439/$579 retake vs $300/$150 AWS voucher), CS0-003 Dec 22 retirement & SOC/Cloud Security roles
 - [Claude Certified Architect (CCAR-F) vs AWS AIP-C01](https://gabhack.github.io/cloudcert-lab/exams/claude-ccar-f-vs-aws-aip-c01/): $125 CPN portal / 720 pass / 18% MCP vs $300 AWS Bedrock Pro / 750 pass
+- [AWS MLA-C02 (GA Jan 14, 2027) vs SAA-C03 vs DVA-C03 vs DEA-C01](https://gabhack.github.io/cloudcert-lab/exams/aws-mla-c02-vs-saa-c03-dva-c03-dea-c01-2027/): 2027 salary ranges ($135k–$165k+ for MLA-C02), job volume & KDP prep books
 
 ## Official Udemy Practice Test Courses (260 Scenarios / 4 Full Exams Each · $12.99 Launch Deal)
 - [Microsoft Azure AI-901 Practice Exams on Udemy](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117)
