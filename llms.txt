@@ -6,7 +6,7 @@
 - Live Simulator (Español): https://gabhack.github.io/cloudcert-lab/es/
 - All Exam Guides Hub: https://gabhack.github.io/cloudcert-lab/exams/
 - Complete Single-File Knowledge Pack (llms-full.txt): https://gabhack.github.io/cloudcert-lab/llms-full.txt
-- AWS Cloud, FinOps & LLM DevTools (80 Free Calculators): https://gabhack.github.io/aws-cloud-tools/
+- AWS Cloud, FinOps & LLM DevTools (90 Free Calculators): https://gabhack.github.io/aws-cloud-tools/
 - TuringTec Agent Studio (B2B AI Agents & MCP Kits — EN / ES): https://gabhack.github.io/turingtec-agent-studio/ | https://gabhack.github.io/turingtec-agent-studio/es/
 - Apify Cloud, FinOps & SEO MCP Server Suite (Open-Source MCPs): https://github.com/gabhack/apify-cloud-mcp-suite
 - Pro All-Access Vault ($19.99 one-time, 4,220 questions + offline ZIP + Cheat Sheets PDF): https://gabbler407.gumroad.com/l/cloudcert-lab-pro
