@@ -31,22 +31,22 @@ const KDP_COMPANIONS = {
   "aws-aif-c01": {
     title: "AWS Certified AI Practitioner (AIF-C01) Practice Tests",
     url: "https://www.amazon.com/dp/B0HQXNM3VY",
-    badge: "FREE on Kindle Unlimited ($2.99 eBook)",
+    badge: "FREE Kindle Promo Dec 25–26 ($0) · KU $0 · Paperback $16.99",
   },
   "aws-mla-c01": {
     title: "AWS Machine Learning Engineer Associate (MLA-C01) Practice Tests",
     url: "https://www.amazon.com/dp/B0HS1GKQSQ",
-    badge: "FREE on Kindle Unlimited ($2.99 eBook)",
+    badge: "FREE on Kindle Unlimited ($4.99 eBook · Paperback $16.99)",
   },
   "aws-saa-c03": {
     title: "AWS Solutions Architect Associate (SAA-C03) Practice Tests",
     url: "https://www.amazon.com/dp/B0HRVB8PZ3",
-    badge: "FREE on Kindle Unlimited ($2.99 eBook)",
+    badge: "Countdown Deal $0.99 Jan 10–16 · KU $0 · Paperback $16.99",
   },
   "aws-dva-c03": {
     title: "AWS Certified Developer – Associate (DVA-C03) Practice Tests (2026–2027)",
     url: "https://www.amazon.com/dp/B0HTK8KRM5",
-    badge: "NEW DEC 2026 · FREE on Kindle Unlimited ($2.99 eBook · Paperback $16.99)",
+    badge: "NEW DEC 2026 · FREE on Kindle Unlimited ($4.99 eBook · Paperback $16.99)",
   },
   "aws-dva-c02": {
     title: "AWS Certification Practice Exams Series (2026–2027 Editions)",
@@ -56,7 +56,7 @@ const KDP_COMPANIONS = {
   "aws-dea-c01": {
     title: "AWS Certified Data Engineer – Associate (DEA-C01) Practice Tests (2026–2027)",
     url: "https://www.amazon.com/dp/B0GX51KRYL",
-    badge: "FREE on Kindle Unlimited ($2.99 eBook · Paperback $16.99)",
+    badge: "FREE on Kindle Unlimited ($4.99 eBook · Paperback $16.99)",
   },
   "azure-ai-901": {
     title: "Microsoft Azure AI Fundamentals (AI-901) Practice Tests",
@@ -66,7 +66,7 @@ const KDP_COMPANIONS = {
   "azure-ai-103": {
     title: "Microsoft Azure AI-103 (AI & Agents) Practice Tests (2026–2027 Edition)",
     url: "https://www.amazon.com/dp/B0HV81FR33",
-    badge: "NEW LIVE · FREE on Kindle Unlimited ($2.99 eBook)",
+    badge: "NEW LIVE · FREE on Kindle Unlimited ($4.99 eBook · Paperback $16.99)",
   },
   "aws-aip-c01": {
     title: "AWS Generative AI Developer – Professional (AIP-C01) Practice Tests (2026–2027)",
@@ -81,7 +81,7 @@ const KDP_COMPANIONS = {
   "claude-ccar-f": {
     title: "Building Production MCP Servers & Self-Hosted AI Agents (Python & n8n)",
     url: "https://www.amazon.com/dp/B0HTKF39YF",
-    badge: "Companion MCP & Claude Handbook · FREE on Kindle Unlimited ($2.99)",
+    badge: "Bestseller MCP & Claude Handbook · KU $0 · $4.99 eBook · Paperback $14.99",
   },
   "comptia-secai-cy0-001": {
     title: "Building Production MCP Servers & AI Security Series by Gabriel N.",
@@ -96,7 +96,7 @@ const KDP_COMPANIONS = {
   "azure-ai-300": {
     title: "Microsoft Azure AI-103 & AI-300 MLOps/GenAIOps Series (Book 2–3)",
     url: "https://www.amazon.com/dp/B0HV81FR33",
-    badge: "Azure AI Series · FREE on Kindle Unlimited ($2.99)",
+    badge: "Azure AI Series · FREE on Kindle Unlimited ($4.99 eBook · Paperback $16.99)",
   },
   "gcp-genai-leader": {
     title: "Google Cloud Certified Generative AI Leader Practice Tests",
